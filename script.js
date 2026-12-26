@@ -2,7 +2,7 @@
    PASSWORD SETTINGS
 ===================================== */
 
-const correctPassword = "2812";
+const correctPassword = "1302";
 
 
 /* =====================================

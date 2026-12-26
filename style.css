@@ -1,0 +1,6714 @@
+/* =====================================
+   COLOR PALETTE
+===================================== */
+
+:root {
+    --soft-blue: #dceeff;
+    --light-blue: #edf6ff;
+    --blue: #a9c8e5;
+    --dark-blue: #587b9d;
+
+    --soft-red: #f7d9de;
+    --red: #d98998;
+    --dark-red: #b96778;
+
+    --primary: #30234F;
+    --text: #536779;
+    --muted: #91a3b3;
+}
+
+
+/* =====================================
+   RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   BODY
+===================================== */
+
+body {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(135deg,
+            #dceeff,
+            #edf6ff,
+            #f9e7eb);
+
+    font-family: 'Nunito', sans-serif;
+
+    overflow: hidden;
+
+    color: var(--text);
+}
+
+
+/* =====================================
+   MAIN PAGE
+===================================== */
+
+
+.welcome-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+
+/* =====================================
+   WELCOME CARD
+===================================== */
+
+
+.welcome-card {
+    width: 100%;
+    max-width: 380px;
+
+    background: rgba(255, 255, 255, 0.88);
+
+    padding: 30px 25px;
+
+    border-radius: 28px;
+
+    text-align: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    box-shadow:
+        0 15px 45px rgba(111, 151, 185, 0.15);
+
+    backdrop-filter: blur(10px);
+
+    animation: cardAppear 1s ease;
+}
+
+
+
+/* =====================================
+   TOP DECORATION
+===================================== */
+
+.top-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+    color: var(--red);
+
+    font-size: 22px;
+}
+
+.top-decoration span:nth-child(2) {
+    color: var(--blue);
+}
+
+
+/* =====================================
+   TITLE
+===================================== */
+
+.small-title {
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 4px;
+
+    color: var(--dark-blue);
+
+    margin-bottom: 18px;
+}
+
+
+h1 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 38px;
+
+    line-height: 1.3;
+
+    font-weight: 600;
+
+    color: #567a9c;
+
+    margin-bottom: 18px;
+}
+
+
+h1 span {
+    color: var(--dark-red);
+
+    font-style: italic;
+}
+
+
+/* =====================================
+   DESCRIPTION
+===================================== */
+
+.description {
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: var(--text);
+
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   LOCK ICON
+===================================== */
+
+.lock-icon {
+    font-size: 35px;
+
+    margin-bottom: 18px;
+
+    animation: float 2s ease-in-out infinite;
+}
+
+
+.password-instruction {
+    font-size: 13px;
+
+    color: var(--muted);
+
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   PASSWORD INPUT
+===================================== */
+
+.password-box {
+    display: flex;
+
+    align-items: center;
+
+    background: var(--light-blue);
+
+    border: 1px solid #c9dff2;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    margin-bottom: 15px;
+}
+
+
+.password-box input {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 15px;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    font-family: 'Nunito', sans-serif;
+
+    font-size: 14px;
+
+    color: var(--text);
+}
+
+
+.password-box input::placeholder {
+    color: #a1b5c7;
+}
+
+
+.toggle-password {
+    padding: 0 15px;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--dark-blue);
+
+    font-family: 'Nunito', sans-serif;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* =====================================
+   ERROR MESSAGE
+===================================== */
+
+.error-message {
+    font-size: 12px;
+
+    color: var(--dark-red);
+
+    margin-bottom: 12px;
+
+    display: none;
+}
+
+
+/* =====================================
+   UNLOCK BUTTON
+===================================== */
+
+
+.unlock-button {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #9B8BC7;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        120deg,
+        #55418C,
+        #7561AC,
+        #385C91
+    );
+
+    color: #FFFFFF;
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    box-shadow: 0 0 15px rgba(139, 92, 246, 0.2);
+}
+
+.unlock-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(196, 181, 253, 0.45);
+}
+
+
+.unlock-button span {
+    margin-left: 8px;
+
+    font-size: 18px;
+}
+
+
+.unlock-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(185, 119, 143, 0.25);
+}
+
+
+/* =====================================
+   BOTTOM TEXT
+===================================== */
+
+.bottom-message {
+    margin-top: 25px;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+    color: var(--muted);
+}
+
+
+/* =====================================
+   BACKGROUND DECORATION
+===================================== */
+
+.decoration {
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+
+.star {
+    color: white;
+
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+
+.star-1 {
+    top: 12%;
+    left: 15%;
+
+    font-size: 30px;
+}
+
+
+.star-2 {
+    top: 20%;
+    right: 15%;
+
+    font-size: 22px;
+
+    animation-delay: 1s;
+}
+
+
+.star-3 {
+    bottom: 15%;
+    left: 20%;
+
+    font-size: 25px;
+
+    animation-delay: 1.5s;
+}
+
+
+.heart {
+    color: var(--red);
+
+    opacity: 0.5;
+
+    animation: float 4s ease-in-out infinite;
+}
+
+
+.heart-1 {
+    top: 30%;
+    left: 8%;
+
+    font-size: 35px;
+}
+
+
+.heart-2 {
+    bottom: 25%;
+    right: 10%;
+
+    font-size: 28px;
+
+    animation-delay: 1s;
+}
+
+
+.heart-3 {
+    top: 75%;
+    right: 20%;
+
+    font-size: 22px;
+
+    animation-delay: 2s;
+}
+
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+}
+
+
+@keyframes sparkle {
+
+    0%,
+    100% {
+        opacity: 0.5;
+
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform: scale(1.3);
+    }
+
+}
+
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-8px);
+    }
+
+    40% {
+        transform: translateX(8px);
+    }
+
+    60% {
+        transform: translateX(-5px);
+    }
+
+    80% {
+        transform: translateX(5px);
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+
+    .welcome-card {
+        padding: 35px 25px;
+
+        border-radius: 22px;
+        margin: auto;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .star-1 {
+        left: 5%;
+    }
+
+    .star-2 {
+        right: 5%;
+    }
+
+}
+
+
+/* =====================================
+   PIN NUMBER INPUT - GALAXY THEME
+===================================== */
+
+.pin-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+#passwordInput {
+    width: 220px;
+    height: 58px;
+
+    background: linear-gradient(
+        135deg,
+        #211A45,
+        #30234F
+    );
+
+    border: 2px solid #9B8BC7;
+    border-radius: 14px;
+
+    outline: none;
+    text-align: center;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 12px;
+
+    color: #FFFFFF;
+    padding-left: 12px;
+
+    box-shadow:
+        0 0 10px rgba(155, 139, 199, 0.2),
+        inset 0 0 12px rgba(155, 139, 199, 0.08);
+
+    transition: 0.3s;
+}
+
+#passwordInput:focus {
+    border-color: #C4B5FD;
+
+    background: linear-gradient(
+        135deg,
+        #30234F,
+        #142B50
+    );
+
+    box-shadow:
+        0 0 12px rgba(196, 181, 253, 0.55),
+        0 0 25px rgba(139, 92, 246, 0.25);
+}
+
+#passwordInput::placeholder {
+    color: #B9ACDF;
+    letter-spacing: 8px;
+}
+
+.pin-hint {
+    font-size: 12px;
+    color: #B9ACDF;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ACTIVE BOX */
+
+.pin-slot.active {
+    border: 2px solid #C4B5FD;
+    background: #30234F;
+
+    box-shadow:
+        0 0 10px rgba(196, 181, 253, 0.4);
+}
+
+/* PIN ERROR */
+
+.pin-container.shake {
+    animation: shake 0.4s;
+}
+
+
+/* =========================
+   GIFT PAGE
+========================= */
+
+.hidden {
+    display: none !important;
+}
+
+.gift-page {
+    min-height: 100vh;
+    width: 100%;
+
+    background: linear-gradient(135deg,
+        #241746,
+        #17113b,
+        #101d42,
+        #080b24
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    position: relative;
+}
+
+.gift-content {
+    width: 100%;
+    max-width: 500px;
+    animation: fadeInGift 1s ease;
+}
+
+.gift-subtitle {
+    color: #d98998;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.gift-content h1 {
+    font-family: 'Playfair Display', serif;
+    color: #587b9d;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.gift-description {
+    color: #7c91a5;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+/* Gift wrapper */
+
+.gift-wrapper {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: 50px auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Gift box */
+
+.gift-box {
+    position: relative;
+    width: 150px;
+    height: 130px;
+    transition: transform 0.3s ease;
+}
+
+.gift-wrapper:hover .gift-box {
+    transform: translateY(-8px);
+}
+
+/* Gift body */
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    width: 150px;
+    height: 110px;
+
+    background: #a9c8e5;
+    border-radius: 8px;
+
+    box-shadow: 0 12px 25px rgba(88, 123, 157, 0.2);
+    overflow: hidden;
+}
+
+.gift-ribbon {
+    position: absolute;
+    width: 28px;
+    height: 100%;
+    background: #f7d9de;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Gift lid */
+
+.gift-lid {
+    position: absolute;
+    width: 170px;
+    height: 35px;
+    left: -10px;
+    top: 5px;
+
+    background: #d98998;
+    border-radius: 8px;
+
+    z-index: 5;
+    transform-origin: left bottom;
+    transition: transform 1s ease;
+}
+
+.lid-ribbon {
+    position: absolute;
+    width: 28px;
+    height: 100%;
+    background: #edf6ff;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Bow */
+
+.gift-bow {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.bow-left,
+.bow-right {
+    width: 35px;
+    height: 28px;
+    background: #f7d9de;
+    border: 3px solid #d98998;
+    border-radius: 50% 50% 50% 10%;
+    position: absolute;
+}
+
+.bow-left {
+    left: -32px;
+    transform: rotate(-25deg);
+}
+
+.bow-right {
+    left: 0;
+    transform: scaleX(-1) rotate(-25deg);
+}
+
+.bow-center {
+    width: 15px;
+    height: 15px;
+    background: #d98998;
+    border-radius: 50%;
+    position: absolute;
+    left: -7px;
+    top: 7px;
+}
+
+/* Open animation */
+
+.gift-box.opened .gift-lid {
+    transform: rotate(-110deg) translateY(-20px);
+}
+
+.gift-box.opened {
+    animation: giftBounce 0.5s ease;
+}
+
+/* Sparkles */
+
+.sparkle {
+    position: absolute;
+    color: #d98998;
+    font-size: 25px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.sparkle1 {
+    top: 20px;
+    left: 20px;
+}
+
+.sparkle2 {
+    top: 30px;
+    right: 20px;
+}
+
+.sparkle3 {
+    bottom: 30px;
+    left: 15px;
+}
+
+.sparkle4 {
+    bottom: 20px;
+    right: 15px;
+}
+
+.gift-box.opened~.sparkle {
+    animation: sparkleAnimation 1.5s ease forwards;
+}
+
+/* Hint */
+
+.click-hint {
+    color: #91a3b3;
+    font-size: 13px;
+    margin-top: 20px;
+    animation: pulseHint 2s infinite;
+}
+
+/* Message after opening */
+
+.gift-message {
+    margin-top: 25px;
+    animation: fadeInGift 1s ease;
+}
+
+.gift-message h2 {
+    color: #d98998;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+.gift-message p {
+    color: #7c91a5;
+    margin-bottom: 25px;
+}
+
+/* Button */
+
+.next-button {
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+
+    background: linear-gradient(135deg,
+            #a9c8e5,
+            #d98998);
+
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(150, 170, 190, 0.25);
+    transition: 0.3s;
+}
+
+.next-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(150, 170, 190, 0.35);
+}
+
+/* Animations */
+
+@keyframes fadeInGift {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes giftBounce {
+    0% {
+        transform: scale(0.8);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes sparkleAnimation {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.5) rotate(20deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(0.5) rotate(45deg);
+    }
+}
+
+@keyframes pulseHint {
+
+    0%,
+    100% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* FIX UNLOCK BUTTON */
+.welcome-page {
+    position: relative;
+    z-index: 10;
+}
+
+.welcome-card {
+    position: relative;
+    z-index: 11;
+}
+
+#passwordInput {
+    position: relative;
+    z-index: 12;
+    pointer-events: auto;
+}
+
+#unlockButton {
+    position: relative;
+    z-index: 15;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+
+/* =========================
+   GIFT PAGE
+========================= */
+
+#giftPage {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+
+    min-height: 100vh;
+    width: 100%;
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    box-sizing: border-box;
+}
+
+#giftPage.hidden {
+    display: none !important;
+}
+
+#giftPage:not(.hidden) {
+    display: flex !important;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* =========================
+   HAPPY BIRTHDAY PAGE
+========================= */
+
+.birthday-page {
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(135deg,
+            #241746,
+            #17113b,
+            #101d42,
+            #080b24);
+
+    font-family: 'Nunito', sans-serif;
+}
+
+.birthday-content {
+    position: relative;
+    z-index: 2;
+
+    width: 90%;
+    max-width: 600px;
+
+    text-align: center;
+    padding: 15px 20px;
+}
+
+.birthday-subtitle {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #7189a8;
+    text-transform: uppercase;
+}
+
+.birthday-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 8vw, 65px);
+    color: #c85d75;
+    margin: 10px 0;
+}
+
+.birthday-name {
+    font-size: 22px;
+    color: #54769a;
+    font-weight: bold;
+}
+
+.birthday-description {
+    color: #71839a;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 430px;
+    margin: 20px auto;
+}
+
+/* CAKE - CUTE CARTOON STYLE */
+
+.cake-container {
+    position: relative;
+    width: 250px;
+    height: 220px;
+    margin: 0 auto;
+}
+
+.cake {
+    position: absolute;
+    width: 200px;
+    height: 170px;
+    left: 25px;
+    bottom: 25px;
+}
+
+/* LAPISAN BAWAH - CREAM */
+
+.cake-bottom {
+    position: absolute;
+    width: 145px;
+    height: 48px;
+    left: 27px;
+    bottom: 0;
+
+    background: #f1ded3;
+    border-radius: 5px 5px 12px 12px;
+
+    box-shadow: inset 0 -5px 0 rgba(190, 145, 130, 0.12);
+}
+
+/* LAPISAN ATAS - SOFT PINK */
+
+.cake-middle {
+    position: absolute;
+    width: 110px;
+    height: 38px;
+    left: 44px;
+    bottom: 40px;
+
+    background: #f4b4c5;
+    border-radius: 5px 5px 3px 3px;
+
+    box-shadow: inset 0 -4px 0 rgba(190, 110, 140, 0.08);
+}
+
+/* FROSTING PUTIH */
+
+.cake-top {
+    position: absolute;
+    width: 116px;
+    height: 13px;
+    left: 41px;
+    bottom: 73px;
+
+    background: #fff0f2;
+    border-radius: 6px 6px 3px 3px;
+    z-index: 2;
+}
+
+.cake-top::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 12px;
+
+    width: 10px;
+    height: 12px;
+
+    background: #fff0f2;
+    border-radius: 0 0 6px 6px;
+
+    box-shadow:
+        28px 2px 0 -1px #fff0f2,
+        58px 0 0 -1px #fff0f2,
+        83px 2px 0 -1px #fff0f2;
+}
+/* CANDLES */
+
+.cake-candles {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 83px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 12px;
+
+    z-index: 5;
+}
+
+.candle {
+    position: relative;
+    width: 12px;
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.candle:hover {
+    transform: translateY(-5px);
+}
+
+.candle-stick {
+    width: 7px;
+    height: 32px;
+    margin: auto;
+
+    background: #a8c9ed;
+    border-radius: 3px;
+}
+
+.candle:nth-child(2) .candle-stick {
+    background: #f6a9bc;
+}
+
+.candle:nth-child(3) .candle-stick {
+    background: #f7d58b;
+}
+
+.flame {
+    position: absolute;
+    top: -13px;
+    left: 2px;
+
+    width: 9px;
+    height: 14px;
+
+    background: #ffbd55;
+    border-radius: 50% 50% 50% 50%;
+
+    box-shadow:
+        0 0 10px #ffcf70,
+        0 0 20px #ffb347;
+
+    animation: flicker 0.6s infinite alternate;
+}
+
+/* PLATE */
+
+.cake-plate {
+    position: absolute;
+
+    bottom: 15px;
+    left: 15px;
+
+    width: 220px;
+    height: 18px;
+
+    background: #fffafa;
+    border-radius: 50%;
+
+    box-shadow: 0 5px 15px rgba(90, 110, 140, 0.15);
+}
+
+/* TEXT */
+
+.candle-instruction {
+    color: #7288a2;
+    font-size: 14px;
+
+    animation: gentlePulse 2s infinite;
+}
+
+.birthday-wish {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #c85d75;
+
+    animation: fadeIn 1s ease;
+}
+
+/* BUTTON */
+
+.birthday-next {
+    margin-top: 20px;
+
+    padding: 13px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #789dc5;
+    color: white;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(100, 130, 170, 0.2);
+
+    transition: 0.3s;
+}
+
+.birthday-next:hover {
+    background: #5f85ae;
+    transform: translateY(-3px);
+}
+
+/* DECORATION */
+
+.birthday-decor {
+    position: absolute;
+    color: rgba(200, 93, 117, 0.3);
+}
+
+.decor-heart {
+    top: 10%;
+    left: 10%;
+    font-size: 60px;
+}
+
+.decor-star {
+    top: 15%;
+    right: 15%;
+    font-size: 40px;
+    color: #e4b66c;
+}
+
+.decor-star2 {
+    bottom: 15%;
+    left: 15%;
+    font-size: 35px;
+    color: #789dc5;
+}
+
+.decor-heart2 {
+    bottom: 10%;
+    right: 10%;
+    font-size: 50px;
+}
+
+@keyframes gentlePulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .birthday-title {
+        font-size: 42px;
+    }
+
+    .birthday-description {
+        font-size: 14px;
+    }
+
+    .cake-container {
+        transform: scale(0.9);
+    }
+
+    .birthday-subtitle {
+        font-size: 11px;
+    }
+
+}
+
+/* =========================
+   BIRTHDAY LETTER PAGE
+========================= */
+
+.letter-page {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+
+    display: flex;
+    flex-direction: column; /* PENTING: susun ke bawah */
+    justify-content: flex-start;
+    align-items: stretch;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    scroll-behavior: smooth;
+
+    background: linear-gradient(135deg,
+        #241746,
+        #17113b,
+        #101d42,
+        #080b24);
+
+    font-family: 'Nunito', sans-serif;
+}
+
+.letter-content {
+    position: relative;
+    z-index: 2;
+
+    width: 90%;
+    max-width: 650px;
+
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.letter-subtitle {
+    color: #8198b3;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.letter-heading {
+    font-family: 'Playfair Display', serif;
+    color: #c66b82;
+    font-size: clamp(30px, 6vw, 45px);
+    margin: 10px 0;
+}
+
+.letter-hint {
+    color: #7892ae;
+    font-size: 14px;
+    margin-bottom: 40px;
+}
+
+
+
+/* OPEN ENVELOPE */
+
+
+
+.envelope.opened .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+
+
+.envelope.opened .envelope-front {
+    z-index: 3;
+}
+
+.envelope.opened .envelope-heart {
+    opacity: 0;
+}
+
+/* BUTTON */
+
+.letter-next {
+    padding: 13px 28px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #789dc5;
+    color: white;
+
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.letter-next:hover {
+    background: #5f85ae;
+    transform: translateY(-3px);
+}
+
+/* DECORATIONS */
+
+.letter-decor {
+    position: absolute;
+    top: 8%;
+    left: 8%;
+
+    color: #c66b82;
+    opacity: 0.3;
+    font-size: 60px;
+}
+
+.letter-decor2 {
+    position: absolute;
+    bottom: 8%;
+    right: 10%;
+
+    color: #d8ad69;
+    opacity: 0.5;
+    font-size: 45px;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    .envelope-container {
+        width: 290px;
+    }
+
+    /* =========================================
+   FINAL ENVELOPE & LETTER ANIMATION
+========================================= */
+
+    /* Envelope stays centered */
+    .envelope-container {
+        position: relative;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .envelope {
+        position: relative;
+        overflow: visible;
+    }
+
+    /* Initial paper inside envelope */
+    .envelope .letter-paper {
+        position: absolute;
+
+        width: 90%;
+        height: 150px;
+
+        left: 5%;
+        bottom: 10px;
+        top: auto;
+
+        transform: translateY(0) scale(1);
+
+        background: #fffdf8;
+        border-radius: 8px;
+
+        overflow: hidden;
+
+        z-index: 2;
+
+        transition: none;
+    }
+
+    /* Envelope flap */
+    .envelope .envelope-flap {
+        transform-origin: top center;
+        transition: transform 0.7s ease;
+    }
+
+    /* Open flap */
+    .envelope.opened .envelope-flap {
+        transform: rotateX(180deg);
+        z-index: 1;
+    }
+
+    /* Paper grows from the CENTER of the screen */
+    .envelope.opened .letter-paper {
+
+        position: fixed;
+
+        width: min(850px, 94vw);
+        height: min(850px, 94vh);
+
+        left: 50%;
+        top: 50%;
+
+        bottom: auto;
+
+        transform: translate(-50%, -50%) scale(1);
+
+        transform-origin: center center;
+
+        border-radius: 18px;
+
+        overflow: hidden;
+
+        z-index: 9999;
+
+        animation: letterExpandFromCenter 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Animation */
+    @keyframes letterExpandFromCenter {
+
+        0% {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.08);
+        }
+
+        40% {
+            opacity: 1;
+        }
+
+        100% {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+    }
+
+    /* Paper text during envelope animation */
+    .envelope.opened .letter-inner {
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        height: 100%;
+
+        padding: 30px;
+
+        box-sizing: border-box;
+    }
+
+    /* Hide the envelope after animation */
+    .envelope-intro {
+        transition: opacity 0.5s ease;
+    }
+
+    /* Full letter page starts from TOP */
+    #letterScrollPage {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .full-letter-section {
+        width: 100%;
+
+        min-height: 100vh;
+        height: auto;
+
+        padding-top: 65px;
+        padding-bottom: 70px;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        box-sizing: border-box;
+    }
+
+    /* Make letter content fully visible */
+    .full-letter-text {
+        width: min(850px, 92vw);
+
+        height: auto;
+        min-height: 0;
+
+        overflow: visible;
+
+        margin: 0 auto;
+    }
+
+    /* Start at the top after transition */
+    #letterPage {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    #letterPage.hidden {
+        display: none !important;
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+
+        .envelope.opened .letter-paper {
+            width: 96vw;
+            height: 90vh;
+        }
+
+        .full-letter-section {
+            padding: 45px 15px;
+        }
+
+        .full-letter-text {
+            width: 94vw;
+            padding: 28px 22px;
+        }
+
+    }
+
+    .letter-inner {
+        padding: 20px;
+        font-size: 12px;
+    }
+
+
+    /* FIX LETTER PAGE VISIBILITY */
+
+    #birthdayPage {
+        z-index: 30;
+    }
+
+    #letterPage {
+        z-index: 40;
+        background: linear-gradient(135deg,
+                #e3efff,
+                #fff3e8,
+                #f8e2e8);
+    }
+
+    #letterPage.hidden {
+        display: none !important;
+    }
+
+    #letterPage:not(.hidden) {
+        display: flex !important;
+    }
+
+    /* =========================
+   ENVELOPE SIZE
+========================= */
+
+    .envelope-container {
+        width: min(420px, 90vw);
+        height: 300px;
+        margin: 30px auto 40px;
+        perspective: 1200px;
+    }
+
+    .envelope {
+        position: relative;
+        width: 100%;
+        height: 250px;
+        margin-top: 30px;
+        cursor: pointer;
+        transition: transform 0.5s ease;
+    }
+
+    
+
+    .envelope-back {
+        position: absolute;
+        inset: 0;
+        background: #b8d0e8;
+        border-radius: 5px;
+        z-index: 1;
+    }
+
+    /* =========================
+   LETTER PAPER
+========================= */
+
+    .letter-paper {
+        position: absolute;
+
+        width: 90%;
+        height: 220px;
+
+        left: 5%;
+        bottom: 10px;
+
+        background: #fffdf8;
+        border-radius: 8px;
+
+        overflow: hidden;
+
+        z-index: 2;
+
+        box-shadow: 0 5px 20px rgba(80, 100, 130, 0.15);
+
+        transition:
+            transform 1.3s cubic-bezier(0.22, 1, 0.36, 1),
+            height 1.3s cubic-bezier(0.22, 1, 0.36, 1),
+            width 1.3s ease;
+    }
+
+    .letter-inner {
+        padding: 35px 40px;
+
+        color: #64778d;
+        text-align: left;
+
+        font-size: 15px;
+        line-height: 2;
+
+        box-sizing: border-box;
+    }
+
+    .letter-inner h2 {
+        font-family: 'Playfair Display', serif;
+        color: #c66b82;
+        text-align: center;
+        font-size: 30px;
+        margin: 15px 0 25px;
+    }
+
+    .letter-inner p {
+        margin-bottom: 18px;
+    }
+
+    .letter-date {
+        text-align: right;
+        font-size: 13px;
+        color: #a0afbe;
+    }
+
+    .letter-closing {
+        text-align: right;
+        color: #c66b82;
+        font-family: 'Playfair Display', serif;
+        font-size: 20px;
+        margin-top: 30px;
+    }
+
+    /* =========================
+   ENVELOPE FRONT
+========================= */
+
+    .envelope-front {
+        position: absolute;
+        inset: 0;
+
+        background: #d5e4f3;
+
+        clip-path: polygon(0 0,
+                50% 55%,
+                100% 0,
+                100% 100%,
+                0 100%);
+
+        z-index: 4;
+    }
+
+    /* =========================
+   ENVELOPE FLAP
+========================= */
+
+    .envelope-flap {
+        position: absolute;
+
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100%;
+
+        background: #a8c4e0;
+
+        clip-path: polygon(0 0,
+                100% 0,
+                50% 58%);
+
+        transform-origin: top center;
+        transform: rotateX(0deg);
+
+        transition:
+            transform 1s ease,
+            filter 0.5s ease;
+
+        z-index: 5;
+
+        backface-visibility: visible;
+    }
+
+    .envelope-heart {
+        position: absolute;
+        top: 75px;
+        left: 50%;
+
+        transform: translateX(-50%);
+
+        color: #c76d83;
+        font-size: 32px;
+
+        z-index: 6;
+
+        transition: opacity 0.5s ease;
+    }
+
+    /* =========================
+   OPEN ANIMATION
+========================= */
+
+    .envelope.opened {
+        cursor: default;
+    }
+
+    .envelope.opened .envelope-flap {
+        transform: rotateX(180deg);
+        z-index: 1;
+    }
+
+    /* LETTER EXPANDS INTO A LARGE CARD */
+
+    .envelope.opened .letter-paper {
+        position: fixed;
+
+        width: min(700px, 90vw);
+        height: min(650px, 82vh);
+
+        left: 50%;
+        bottom: auto;
+        top: 50%;
+
+        transform: translate(-50%, -50%);
+
+        overflow-y: auto;
+
+        z-index: 100;
+
+        border-radius: 15px;
+
+        box-shadow:
+            0 20px 60px rgba(60, 80, 110, 0.25);
+
+        transition:
+            width 1s ease,
+            height 1s ease,
+            transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+
+    /* MAKE TEXT BIGGER */
+
+    .envelope.opened .letter-inner {
+        padding: 55px 65px;
+
+        font-size: 17px;
+        line-height: 2.1;
+    }
+
+    .envelope.opened .letter-inner h2 {
+        font-size: 38px;
+        margin-bottom: 30px;
+    }
+
+    .envelope.opened .letter-date {
+        font-size: 14px;
+    }
+
+    .envelope.opened .letter-closing {
+        font-size: 24px;
+        margin-top: 40px;
+    }
+
+
+    /* MOBILE */
+
+    @media (max-width: 600px) {
+
+        .envelope.opened .letter-paper {
+            width: 92vw;
+            height: 80vh;
+        }
+
+        .envelope.opened .letter-inner {
+            padding: 30px 25px;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .envelope.opened .letter-inner h2 {
+            font-size: 28px;
+        }
+
+    }
+
+    /* =====================================
+   FULL SCREEN LETTER & LITTLE NOTES
+===================================== */
+
+    #letterPage {
+        position: fixed;
+        inset: 0;
+        z-index: 40;
+
+        width: 100%;
+        height: 100%;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        display: block;
+
+        background: linear-gradient(135deg,
+                #e3efff,
+                #fff3e8,
+                #f8e2e8);
+    }
+
+    /* ENVELOPE INTRO */
+
+    .envelope-intro {
+        min-height: 100vh;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+
+        padding: 30px 20px;
+        box-sizing: border-box;
+    }
+
+    .letter-subtitle {
+        color: #8198b3;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        font-size: 13px;
+    }
+
+    .letter-heading {
+        font-family: 'Playfair Display', serif;
+        color: #c66b82;
+        font-size: clamp(30px, 5vw, 48px);
+    }
+
+    .letter-hint {
+        color: #7892ae;
+        margin-bottom: 30px;
+    }
+
+    /* ENVELOPE */
+
+    .envelope-container {
+        width: 320px;
+        max-width: 85vw;
+        height: 220px;
+        perspective: 1000px;
+    }
+
+    .envelope {
+        position: relative;
+        width: 100%;
+        height: 190px;
+        cursor: pointer;
+        transition: transform 0.4s ease;
+    }
+
+    .envelope:hover {
+        transform: translateY(-5px);
+    }
+
+    /* ENVELOPE BACK */
+.envelope-back {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(135deg, #51477f, #292653);
+
+    border: 1px solid #8277b8;
+    border-radius: 5px;
+
+    box-shadow: 0 0 18px rgba(154, 132, 255, 0.25);
+
+    z-index: 1;
+}
+
+    .envelope-front {
+        position: absolute;
+        inset: 0;
+
+        background: #d5e4f3;
+
+        clip-path: polygon(0 0,
+                50% 55%,
+                100% 0,
+                100% 100%,
+                0 100%);
+
+        z-index: 4;
+    }
+
+    .envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(135deg, #9186c8, #51477f);
+
+    clip-path: polygon(0 0,
+        100% 0,
+        50% 58%);
+
+    transform-origin: top center;
+    transform: rotateX(0deg);
+
+    transition:
+        transform 1s ease,
+        filter 0.5s ease;
+
+    z-index: 5;
+    backface-visibility: visible;
+}
+
+    .envelope-heart {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #f5e9ff;
+    font-size: 32px;
+
+    z-index: 6;
+
+    text-shadow:
+        0 0 5px #e7c9ff,
+        0 0 12px #bd9cff,
+        0 0 22px #9877ff;
+
+    animation: heartGlow 2s ease-in-out infinite;
+
+    transition: opacity 0.4s;
+}
+
+    .letter-paper {
+        position: absolute;
+        width: 90%;
+        height: 150px;
+        left: 5%;
+        bottom: 10px;
+
+        background: #fffdf8;
+        border-radius: 5px;
+
+        z-index: 2;
+
+        transition: transform 1s ease;
+    }
+
+    /* ENVELOPE OPEN */
+
+    .envelope.opened .envelope-flap {
+        transform: rotateX(180deg);
+    }
+
+    .envelope.opened .letter-paper {
+        transform: translateY(-100px);
+    }
+
+    .envelope.opened .envelope-heart {
+        opacity: 0;
+    }
+
+    /* =====================================
+   SCROLL PAGE
+===================================== */
+
+    .letter-scroll-page {
+    width: 100%;
+    display: block;
+
+    background:
+        radial-gradient(ellipse at 20% 20%, rgba(105, 65, 170, 0.45), transparent 45%),
+        radial-gradient(ellipse at 80% 70%, rgba(50, 90, 170, 0.4), transparent 45%),
+        linear-gradient(135deg, #080b24, #17113b, #101d42);
+
+    background-attachment: fixed;
+}
+
+    .full-letter-section {
+        position: relative;
+
+        min-height: 100vh;
+
+        padding: 80px 20px 60px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        box-sizing: border-box;
+
+        background: transparent;
+    
+    }
+
+    .full-letter-label {
+        color: #8da3bb;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .full-letter-title {
+        font-family: 'Playfair Display', serif;
+        color: #ffffff;
+
+        font-size: clamp(35px, 6vw, 60px);
+
+        text-align: center;
+        line-height: 1.3;
+    }
+
+    .full-letter-title span {
+        display: block;
+        color: #d9c5ff;
+    }
+
+    .letter-divider {
+        color: #d4a5af;
+        font-size: 24px;
+        margin: 20px 0 35px;
+    }
+
+    /* LETTER BODY */
+
+    .full-letter-text {
+        width: 100%;
+        max-width: 750px;
+
+        background: rgba(255, 255, 255, 0.75);
+
+        padding: 50px 60px;
+
+        border-radius: 20px;
+
+        box-shadow:
+            0 10px 40px rgba(100, 120, 150, 0.08);
+
+        box-sizing: border-box;
+
+        color: #667b91;
+
+        font-size: 17px;
+        line-height: 2.2;
+    }
+
+    .full-letter-text p {
+        margin-bottom: 25px;
+    }
+
+    .letter-date-full {
+        text-align: right;
+        color: #a0afbe;
+        font-size: 14px;
+    }
+
+    .full-letter-closing {
+        text-align: right;
+
+        color: #c66b82;
+
+        font-family: 'Playfair Display', serif;
+        font-size: 24px;
+
+        margin-top: 40px;
+    }
+
+    .letter-bottom-heart {
+        font-size: 40px;
+        color: #c66b82;
+        margin: 40px 0;
+    }
+
+    .letter-decoration {
+        position: absolute;
+        top: 50px;
+        left: 8%;
+
+        font-size: 60px;
+        color: #d9a6b5;
+        opacity: 0.4;
+    }
+
+    /* SCROLL BUTTON */
+
+    .scroll-to-notes {
+        margin-top: 30px;
+
+        border: none;
+        border-radius: 30px;
+
+        padding: 15px 30px;
+
+        background: #789dc5;
+        color: white;
+
+        font-family: 'Nunito', sans-serif;
+        font-size: 16px;
+
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .scroll-to-notes:hover {
+        background: #5f85ae;
+        transform: translateY(-3px);
+    }
+
+    /* =====================================
+   LITTLE NOTES
+===================================== */
+
+    .little-notes-section {
+        min-height: 100vh;
+
+        padding: 80px 20px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        text-align: center;
+
+        box-sizing: border-box;
+
+        background: transparent !important;
+    }
+
+    .notes-label {
+        color: #8da3bb;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-size: 12px;
+    }
+
+    .notes-title {
+        font-family: 'Playfair Display', serif;
+        color: #c66b82;
+
+        font-size: clamp(40px, 6vw, 65px);
+        margin: 10px 0;
+    }
+
+    .notes-subtitle {
+        color: #789dc5;
+        font-family: 'Playfair Display', serif;
+        font-size: 28px;
+    }
+
+    .notes-description {
+        max-width: 450px;
+        color: #7b8da3;
+        line-height: 1.8;
+    }
+
+    
+/* JAR - GALAXY THEME */
+
+.notes-jar-placeholder {
+    position: relative;
+    width: 220px;
+    height: 270px;
+    margin: 40px auto 20px;
+}
+
+/* JAR LID */
+.jar-lid {
+    position: absolute;
+    width: 150px;
+    height: 25px;
+    top: 10px;
+    left: 35px;
+
+    background: linear-gradient(135deg, #8273bd, #514477);
+    border: 1px solid #b9a7e8;
+    border-radius: 8px;
+
+    box-shadow: 0 0 15px rgba(173, 145, 255, 0.35);
+}
+
+/* JAR GLASS */
+.jar-body {
+    position: absolute;
+    width: 180px;
+    height: 220px;
+    top: 30px;
+    left: 20px;
+
+    box-sizing: border-box;
+    border: 3px solid rgba(211, 195, 255, 0.75);
+    border-radius: 35px 35px 45px 45px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(177, 155, 255, 0.16),
+        rgba(75, 105, 180, 0.13)
+    );
+
+    box-shadow:
+        inset 0 0 25px rgba(204, 185, 255, 0.2),
+        0 0 20px rgba(157, 130, 255, 0.2),
+        0 10px 30px rgba(0, 0, 0, 0.15);
+
+    overflow: hidden;
+}
+
+
+/* GALAXY MINI NOTE TILES */
+
+.jar-note {
+    position: absolute;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #eee7ff;
+    color: #7762a8;
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    box-shadow:
+        0 4px 9px rgba(10, 8, 35, 0.25),
+        inset 0 1px 4px rgba(255, 255, 255, 0.8);
+
+    font-size: 21px;
+    font-weight: bold;
+
+    z-index: 2;
+}
+
+/* POSITIONS */
+
+
+/* INITIAL POSITION - NOTES PILED AT THE BOTTOM */
+
+#letterPage .jar-body .note-one {
+    bottom: 8px;
+    left: 12px;
+    transform: rotate(-18deg);
+}
+
+#letterPage .jar-body .note-two {
+    bottom: 12px;
+    left: 48px;
+    transform: rotate(12deg);
+}
+
+#letterPage .jar-body .note-three {
+    bottom: 5px;
+    left: 85px;
+    transform: rotate(20deg);
+}
+
+#letterPage .jar-body .note-four {
+    bottom: 42px;
+    left: 35px;
+    transform: rotate(8deg);
+}
+
+#letterPage .jar-body .note-five {
+    bottom: 38px;
+    left: 78px;
+    transform: rotate(-12deg);
+}
+
+
+    /* NOTES BUTTON */
+
+    .notes-button {
+        border: none;
+        border-radius: 30px;
+
+        padding: 14px 28px;
+
+        background: #789dc5;
+        color: white;
+
+        font-family: 'Nunito', sans-serif;
+        font-size: 15px;
+
+        cursor: pointer;
+
+        transition: 0.3s;
+
+        margin: 10px;
+    }
+
+    .notes-button:hover {
+        background: #5f85ae;
+        transform: translateY(-3px);
+    }
+
+    /* NOTE CARD */
+
+    .note-card {
+        width: min(400px, 90vw);
+
+        margin: 25px auto;
+
+        padding: 30px;
+
+        background: #fffdf8;
+
+        border-radius: 15px;
+
+        box-shadow:
+            0 10px 35px rgba(100, 120, 150, 0.12);
+
+        animation: noteAppear 0.5s ease;
+
+        box-sizing: border-box;
+    }
+
+    .note-card-content {
+        color: #71869d;
+        font-family: 'Playfair Display', serif;
+        font-size: 20px;
+        line-height: 1.8;
+    }
+
+    .note-card-heart {
+        color: #c66b82;
+        font-size: 30px;
+    }
+
+    .note-card-footer {
+        display: block;
+
+        margin-top: 25px;
+
+        color: #c66b82;
+        font-size: 14px;
+    }
+
+    @keyframes noteAppear {
+        from {
+            opacity: 0;
+            transform: translateY(20px) rotate(-3deg);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0) rotate(0);
+        }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 600px) {
+
+        .full-letter-section {
+            padding: 60px 15px;
+        }
+
+        .full-letter-text {
+            padding: 30px 25px;
+            font-size: 15px;
+            line-height: 2;
+        }
+
+        .full-letter-closing {
+            font-size: 21px;
+        }
+
+        .little-notes-section {
+            padding: 60px 15px;
+        }
+
+    }
+
+    /* FIX LETTER PAGE POSITION */
+
+    #letterPage {
+        scroll-behavior: smooth;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    #letterScrollPage {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .full-letter-section {
+        min-height: 100vh;
+        height: auto;
+
+        justify-content: flex-start;
+        padding-top: 80px;
+        padding-bottom: 60px;
+
+        box-sizing: border-box;
+    }
+
+    .full-letter-title {
+        margin-top: 20px;
+    }
+
+    .full-letter-text {
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+    }
+
+    /* ==========================================
+   ENVELOPE SIZE FIX
+========================================== */
+.envelope {
+    position: relative;
+
+    width: 320px;
+    max-width: 100%;
+    height: 200px;
+
+    margin: 0 auto;
+
+    overflow: visible;
+
+    transform-style: preserve-3d;
+
+    animation: envelopeFloat 4s ease-in-out infinite;
+}
+    .envelope-intro {
+        min-height: 100vh;
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+        padding: 30px 20px;
+        box-sizing: border-box;
+    }
+
+
+    .envelope-container {
+        position: relative;
+
+        width: 320px;
+        max-width: 85vw;
+        height: 230px;
+
+        margin: 20px auto;
+    }
+
+    .envelope {
+        position: relative;
+
+        width: 320px;
+        max-width: 100%;
+        height: 200px;
+
+        margin: 0 auto;
+
+        overflow: visible;
+    }
+
+    /* Kertas kecil di dalam amplop */
+    .envelope .letter-paper {
+        position: absolute;
+
+        width: 90%;
+        height: 150px;
+
+        left: 5%;
+        top: auto;
+        bottom: 10px;
+
+        transform: none;
+
+        background: #fffdf8;
+
+        border-radius: 5px;
+        overflow: hidden;
+
+        z-index: 2;
+    }
+
+    /* Flap amplop */
+    .envelope .envelope-flap {
+        position: absolute;
+
+        width: 100%;
+        height: 100%;
+
+        inset: 0;
+
+        clip-path: polygon(0 0,
+                100% 0,
+                50% 58%);
+
+        background: #a8c4e0;
+
+        transform-origin: top center;
+
+        transition: transform 0.8s ease;
+
+        z-index: 5;
+    }
+
+    /* Depan amplop */
+    .envelope .envelope-front {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(135deg, #7770ae, #403968);
+
+    clip-path: polygon(0 0,
+        50% 55%,
+        100% 0,
+        100% 100%,
+        0 100%);
+
+    z-index: 4;
+}
+
+    /* ==========================================
+   LETTER EXPANSION
+========================================== */
+
+    .envelope.opened .letter-paper {
+
+        position: fixed;
+
+        width: min(680px, 90vw);
+        height: min(600px, 85vh);
+
+        top: 50%;
+        left: 50%;
+
+        bottom: auto;
+
+        transform: translate(-50%, -50%);
+
+        transform-origin: center;
+
+        border-radius: 15px;
+
+        z-index: 9999;
+
+        animation: letterExpand 1s ease forwards;
+    }
+
+    @keyframes letterExpand {
+
+        0% {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.1);
+        }
+
+        50% {
+            opacity: 1;
+        }
+
+        100% {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+    }
+
+    /* ==========================================
+   FULL LETTER PAGE
+========================================== */
+
+    #letterScrollPage {
+        width: 100%;
+    }
+
+    .full-letter-section {
+
+        width: 100%;
+
+        min-height: 100vh;
+
+        padding: 65px 20px 60px;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: flex-start;
+
+        box-sizing: border-box;
+    }
+
+    /* Judul */
+    .full-letter-title {
+
+        max-width: 750px;
+
+        margin: 20px auto;
+
+        font-size: clamp(32px, 4vw, 48px);
+
+        line-height: 1.4;
+
+        text-align: center;
+    }
+
+    /* Isi surat */
+    .full-letter-text {
+
+        width: 100%;
+        max-width: 680px;
+
+        margin: 20px auto;
+
+        padding: 45px 55px;
+
+        box-sizing: border-box;
+
+        background: rgba(255, 255, 255, 0.82);
+
+        border-radius: 20px;
+
+        box-shadow:
+            0 10px 40px rgba(100, 120, 150, 0.10);
+
+        font-size: 16px;
+        line-height: 2;
+
+        color: #647b93;
+
+        overflow: visible;
+    }
+
+    /* Paragraph spacing */
+    .full-letter-text p {
+        margin: 0 0 22px;
+    }
+
+    /* Date */
+    .full-letter-text .letter-date-full {
+        text-align: right;
+        font-size: 14px;
+        color: #9aabba;
+    }
+
+    /* Closing */
+    .full-letter-text .full-letter-closing {
+        text-align: right;
+
+        font-family: 'Playfair Display', serif;
+
+        font-size: 22px;
+        line-height: 1.8;
+
+        color: #c66b82;
+
+        margin-top: 35px;
+    }
+
+    /* Scroll button */
+    .scroll-to-notes {
+
+        margin: 30px auto;
+
+        padding: 14px 28px;
+
+        border: none;
+        border-radius: 30px;
+
+        background: #789dc5;
+        color: white;
+
+        font-size: 15px;
+
+        cursor: pointer;
+    }
+
+    /* ==========================================
+   MOBILE
+========================================== */
+
+    @media (max-width: 600px) {
+
+        .envelope-container {
+            width: 280px;
+            height: 210px;
+        }
+
+        .envelope {
+            width: 280px;
+            height: 175px;
+        }
+
+        .envelope.opened .letter-paper {
+            width: 94vw;
+            height: 85vh;
+        }
+
+        .full-letter-section {
+            padding: 45px 15px;
+        }
+
+        .full-letter-text {
+            width: 100%;
+            padding: 28px 24px;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .full-letter-text .full-letter-closing {
+            font-size: 20px;
+        }
+    }
+}
+
+
+/* FINAL ENVELOPE SIZE */
+#letterPage .envelope-container {
+    width: 320px !important;
+    height: 220px !important;
+    max-width: 90vw;
+    margin: 35px auto !important;
+    perspective: 1200px;
+}
+
+#letterPage .envelope {
+    width: 320px !important;
+    height: 190px !important;
+    max-width: 90vw;
+}
+
+/* LETTER PAPER INSIDE ENVELOPE */
+#letterPage .letter-paper,
+#letterPage .envelope.opened .letter-paper {
+    width: 280px !important;
+    height: 170px !important;
+    max-width: 85vw;
+}
+
+/* FULL LETTER PAGE */
+#letterPage .full-letter-section {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 45px 55px;
+    box-sizing: border-box;
+}
+
+#letterPage .full-letter-text {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   FIX LETTER PAGE & LITTLE NOTES
+================================= */
+
+#letterPage,
+#letterPage * {
+    box-sizing: border-box;
+}
+
+#letterScrollPage {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    padding: 40px 20px 80px;
+}
+
+/* SURAT ULANG TAHUN */
+
+#letterPage .full-letter-section {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 90px;
+    padding: 55px 65px;
+    background: rgba(255, 255, 255, 0.78);
+    border-radius: 25px;
+    box-shadow: 0 12px 40px rgba(91, 125, 157, 0.12);
+}
+
+#letterPage .letter-decoration,
+#letterPage .full-letter-label,
+#letterPage .full-letter-title,
+#letterPage .letter-divider,
+#letterPage .letter-bottom-heart {
+    text-align: center;
+}
+
+#letterPage .full-letter-label {
+    margin-bottom: 15px;
+    color: #7896b5;
+    letter-spacing: 3px;
+}
+
+#letterPage .full-letter-title {
+    font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.3;
+    color: #6386a8;
+    margin-bottom: 25px;
+}
+
+#letterPage .full-letter-title span {
+    color: #ce7188;
+    font-style: italic;
+}
+
+#letterPage .letter-divider {
+    margin: 25px 0;
+    color: #ce7188;
+}
+
+#letterPage .full-letter-text {
+    width: 100%;
+    padding: 0;
+    color: #5c7187;
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+#letterPage .full-letter-text p {
+    margin-bottom: 20px;
+}
+
+#letterPage .full-letter-closing {
+    margin-top: 35px;
+    color: #ce7188;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    text-align: right;
+}
+
+#letterPage .letter-bottom-heart {
+    margin-top: 35px;
+    color: #ce7188;
+    font-size: 30px;
+}
+
+/* TOMBOL MENUJU LITTLE NOTES */
+
+#letterPage .scroll-to-notes {
+    display: block;
+    margin: 35px auto 0;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(120deg, #a9c8e5, #d989a0);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#letterPage .scroll-to-notes:hover {
+    transform: translateY(-3px);
+}
+
+
+/* LITTLE NOTES - GALAXY THEME */
+
+#letterPage .little-notes-section {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 65px 20px 80px;
+    box-sizing: border-box;
+    text-align: center;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#letterPage .notes-label {
+    color: #c8b9e8;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+#letterPage .notes-title {
+    margin: 15px 0;
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 6vw, 48px);
+    text-shadow: 0 0 18px rgba(200, 180, 255, 0.4);
+}
+
+#letterPage .notes-subtitle {
+    color: #d9c5ff;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+#letterPage .notes-description {
+    color: #e5e0f5;
+    line-height: 1.7;
+}
+
+
+/* JAR OF WISHES */
+
+#letterPage .notes-jar-placeholder {
+    width: 190px;
+    height: 260px;
+    margin: 45px auto 25px;
+    position: relative;
+}
+
+#letterPage .jar-lid {
+    width: 125px;
+    height: 25px;
+    margin: 0 auto;
+    border-radius: 8px 8px 4px 4px;
+    background: #a9c8e5;
+    border: 2px solid #8eafcf;
+    position: relative;
+    z-index: 2;
+}
+
+#letterPage .jar-body {
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    width: 170px;
+    height: 225px;
+    border: 3px solid rgba(126, 166, 199, 0.8);
+    border-radius: 25px 25px 35px 35px;
+    background: rgba(219, 237, 250, 0.65);
+    box-shadow: inset 0 0 20px rgba(255,255,255,0.7);
+    overflow: hidden;
+}
+
+#letterPage .jar-note {
+    position: absolute;
+    color: #ce7188;
+    font-size: 30px;
+}
+
+#letterPage .note-one {
+    top: 35px;
+    left: 25px;
+}
+
+#letterPage .note-two {
+    top: 75px;
+    right: 25px;
+}
+
+#letterPage .note-three {
+    top: 120px;
+    left: 55px;
+}
+
+#letterPage .note-four {
+    top: 155px;
+    right: 30px;
+}
+
+#letterPage .note-five {
+    top: 175px;
+    left: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    #letterScrollPage {
+        padding: 20px 12px 50px;
+    }
+
+    #letterPage .full-letter-section {
+        padding: 30px 22px;
+    }
+
+    #letterPage .full-letter-text {
+        font-size: 14px;
+    }
+
+    #letterPage .little-notes-section {
+        padding: 40px 15px;
+    }
+
+    #letterPage .notes-title {
+        font-size: 38px;
+    }
+}
+
+/* =================================
+   LITTLE NOTES - JAR OF WISHES
+================================= */
+
+#letterPage .notes-jar-placeholder {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#letterPage .notes-jar-placeholder:hover {
+    transform: translateY(-8px);
+}
+
+#letterPage .jar-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#letterPage .jar-note {
+    animation: floatNote 3s ease-in-out infinite alternate;
+}
+
+#letterPage .note-two {
+    animation-delay: 0.5s;
+}
+
+#letterPage .note-three {
+    animation-delay: 1s;
+}
+
+#letterPage .note-four {
+    animation-delay: 1.5s;
+}
+
+@keyframes floatNote {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-9px);
+    }
+}
+
+/* BUTTON */
+
+#letterPage .notes-button {
+    display: block;
+    margin: 25px auto;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(120deg, #a9c8e5, #d989a0);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#letterPage .notes-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(120, 150, 181, 0.2);
+}
+
+/* NOTE CARD */
+
+#letterPage .note-card {
+    width: 100%;
+    max-width: 390px;
+    margin: 35px auto 20px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(206, 113, 136, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(91, 125, 157, 0.12);
+    animation: noteAppear 0.6s ease;
+}
+
+#letterPage .note-card-content {
+    padding: 30px 22px;
+    border: 1px dashed #d99aaa;
+    border-radius: 14px;
+    text-align: center;
+}
+
+#letterPage .note-card-heart {
+    display: block;
+    margin-bottom: 15px;
+    color: #ce7188;
+    font-size: 30px;
+}
+
+#letterPage #noteMessage {
+    color: #5c7187;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+#letterPage .note-card-footer {
+    display: block;
+    margin-top: 20px;
+    color: #ce7188;
+    font-size: 13px;
+    font-style: italic;
+}
+
+@keyframes noteAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+/* FIX LITTLE NOTES BUTTON CLICK */
+
+#letterPage .notes-button {
+    position: relative !important;
+    z-index: 100 !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+}
+
+#letterPage .little-notes-section {
+    position: relative;
+    z-index: 1;
+}
+
+#letterPage .notes-jar-placeholder {
+    position: relative;
+    z-index: 2;
+}
+
+#letterPage .jar-body {
+    pointer-events: none;
+}
+
+#letterPage .notes-button {
+    position: relative;
+    z-index: 100;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+#letterPage .little-notes-section {
+    position: relative;
+    z-index: 1;
+}
+
+#letterPage .notes-jar-placeholder {
+    position: relative;
+    z-index: 2;
+}
+
+#letterPage .jar-body {
+    pointer-events: none;
+}
+
+/* =====================================
+   LITTLE NOTES ANIMATION
+===================================== */
+
+/* Jar shaking */
+.notes-jar-placeholder.shake {
+    animation: jarShake 0.7s ease;
+}
+
+@keyframes jarShake {
+    0%, 100% {
+        transform: rotate(0);
+    }
+
+    20% {
+        transform: rotate(-7deg);
+    }
+
+    40% {
+        transform: rotate(7deg);
+    }
+
+    60% {
+        transform: rotate(-5deg);
+    }
+
+    80% {
+        transform: rotate(5deg);
+    }
+}
+
+/* Paper floating */
+.jar-note {
+    transition: transform 0.7s ease;
+}
+
+.notes-jar-placeholder.shake .note-one {
+    transform: translate(-15px, -35px) rotate(-25deg);
+}
+
+.notes-jar-placeholder.shake .note-two {
+    transform: translate(20px, -45px) rotate(25deg);
+}
+
+.notes-jar-placeholder.shake .note-three {
+    transform: translate(-10px, -25px) rotate(15deg);
+}
+
+/* Note card animation */
+.note-card {
+    animation: noteAppear 0.6s ease;
+}
+
+@keyframes noteAppear {
+    from {
+        opacity: 0;
+        scale: 0.75;
+    }
+
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+/* =====================================
+   PAPER FLYING ANIMATION
+===================================== */
+
+.notes-jar-placeholder.paper-fly .note-one {
+    animation: paperFlyOne 0.9s ease-out forwards;
+}
+
+.notes-jar-placeholder.paper-fly .note-two {
+    animation: paperFlyTwo 0.9s ease-out forwards;
+}
+
+.notes-jar-placeholder.paper-fly .note-three {
+    animation: paperFlyThree 0.9s ease-out forwards;
+}
+
+.notes-jar-placeholder.paper-fly .note-four {
+    animation: paperFlyFour 0.9s ease-out forwards;
+}
+
+.notes-jar-placeholder.paper-fly .note-five {
+    animation: paperFlyFive 0.9s ease-out forwards;
+}
+
+@keyframes paperFlyOne {
+    0% {
+        transform: translate(0, 0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-35px, -110px) rotate(-35deg);
+        opacity: 0;
+    }
+}
+
+@keyframes paperFlyTwo {
+    0% {
+        transform: translate(0, 0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(40px, -125px) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+@keyframes paperFlyThree {
+    0% {
+        transform: translate(0, 0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-15px, -90px) rotate(25deg);
+        opacity: 0;
+    }
+}
+
+@keyframes paperFlyFour {
+    0% {
+        transform: translate(0, 0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(35px, -100px) rotate(-25deg);
+        opacity: 0;
+    }
+}
+
+@keyframes paperFlyFive {
+    0% {
+        transform: translate(0, 0) rotate(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-5px, -120px) rotate(40deg);
+        opacity: 0;
+    }
+}
+
+/* =====================================
+   MUSIC PLAYER
+===================================== */
+
+.music-widget {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 9999;
+    font-family: 'Nunito', sans-serif;
+}
+
+.music-capsule {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 285px;
+    padding: 9px 12px;
+
+    background: #26351d;
+    border: 3px solid #35452b;
+    border-radius: 50px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+.music-disc {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #d87999;
+    color: white;
+    font-size: 17px;
+}
+
+.music-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.music-title {
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.music-artist {
+    color: #d5c7b9;
+    font-size: 10px;
+}
+
+.music-play,
+.music-expand {
+    border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.music-play {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+
+    background: #e99bb2;
+    color: #26351d;
+    font-size: 15px;
+}
+
+.music-expand {
+    background: transparent;
+    color: white;
+    font-size: 16px;
+}
+
+.music-panel {
+    display: block;
+}
+
+.spotify-panel {
+    width: 300px;
+    margin-bottom: 10px;
+    padding: 5px;
+
+    background: #26351d;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Equalizer */
+
+.music-equalizer {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    height: 20px;
+}
+
+.music-equalizer span {
+    width: 3px;
+    height: 8px;
+    background: #e99bb2;
+    border-radius: 5px;
+}
+
+.music-widget.playing .music-equalizer span {
+    animation: equalizer 0.6s infinite alternate;
+}
+
+.music-equalizer span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.music-equalizer span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes equalizer {
+    from { height: 5px; }
+    to { height: 18px; }
+}
+
+@media (max-width: 480px) {
+    .music-widget {
+        left: 10px;
+        bottom: 12px;
+    }
+
+    .music-capsule {
+        width: 270px;
+    }
+}
+
+/* YOUTUBE PLAYER PANEL */
+
+.youtube-panel {
+    width: 300px;
+    margin-bottom: 10px;
+    padding: 8px;
+    background: #26351d;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.youtube-panel iframe {
+    display: block;
+    max-width: 100%;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 20% 20%, rgba(105, 65, 170, 0.45), transparent 40%),
+        radial-gradient(ellipse at 80% 30%, rgba(50, 90, 170, 0.4), transparent 40%),
+        radial-gradient(ellipse at 50% 90%, rgba(140, 65, 140, 0.3), transparent 45%),
+        linear-gradient(135deg, #080b24, #17113b, #101d42);
+
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* GALAXY PIN INPUT */
+.pin-input,
+.pin-display,
+#pinInput {
+    background: linear-gradient(
+        135deg,
+        #211A45,
+        #30234F
+    );
+
+    color: #FFFFFF;
+    border: 1.5px solid #9B8BC7;
+    border-radius: 15px;
+
+    box-shadow:
+        0 0 10px rgba(155, 139, 199, 0.25),
+        inset 0 0 12px rgba(155, 139, 199, 0.08);
+
+    outline: none;
+}
+
+.pin-input:focus,
+.pin-display:focus,
+#pinInput:focus {
+    border-color: #C4B5FD;
+
+    box-shadow:
+        0 0 12px rgba(196, 181, 253, 0.55),
+        0 0 25px rgba(139, 92, 246, 0.25);
+}
+
+
+/* =====================================
+   GALAXY PIN KEYPAD
+===================================== */
+
+#passwordInput {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.pin-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px auto;
+}
+
+/* PIN DOTS */
+
+.pin-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0 30px;
+}
+
+.pin-dots span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    border: 1.5px solid #9B8BC7;
+    background: transparent;
+    transition: 0.2s;
+}
+
+.pin-dots span.filled {
+    background: #C4B5FD;
+    box-shadow: 0 0 10px #A78BFA;
+}
+
+/* KEYPAD */
+
+.pin-keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 58px);
+    gap: 12px;
+    justify-content: center;
+}
+
+.pin-key {
+    width: 58px;
+    height: 58px;
+
+    border: 1px solid rgba(196, 181, 253, 0.08);
+    border-radius: 50%;
+
+    background: rgba(130, 91, 137, 0.18);
+
+    color: #FFFFFF;
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.pin-key:hover {
+    background: rgba(167, 139, 250, 0.3);
+    transform: scale(1.06);
+}
+
+.pin-key:active {
+    transform: scale(0.92);
+}
+
+/* DELETE BUTTON */
+
+.pin-delete {
+    color: #E6D9F2;
+}
+
+/* SUBMIT BUTTON */
+
+.pin-submit {
+    background: #3299DD;
+    color: white;
+    border: none;
+    font-size: 23px;
+}
+
+.pin-submit:hover {
+    background: #54B5F0;
+    box-shadow: 0 0 15px rgba(50, 153, 221, 0.5);
+}
+
+#unlockButton {
+    display: none;
+}
+
+.welcome-card {
+    box-sizing: border-box;
+    max-width: 430px;
+    padding: 25px 25px;
+    margin: auto;
+}
+
+.pin-container {
+    margin: 12px auto;
+}
+
+.pin-dots {
+    margin: 8px 0 20px;
+}
+
+.pin-keypad {
+    grid-template-columns: repeat(3, 52px);
+    gap: 10px;
+}
+
+.pin-key {
+    width: 52px;
+    height: 52px;
+}
+
+.description {
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.password-instruction {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+/* PIN KEYPAD - GALAXY DARK THEME */
+
+.pin-key {
+    background: rgba(65, 53, 105, 0.85);
+    border: 1px solid rgba(190, 170, 255, 0.25);
+    color: #F4EEFF;
+    box-shadow: 0 4px 12px rgba(10, 8, 35, 0.2);
+}
+
+.pin-key:hover {
+    background: rgba(100, 78, 155, 0.95);
+    box-shadow: 0 0 15px rgba(167, 139, 250, 0.3);
+    transform: scale(1.06);
+}
+
+.pin-key:active {
+    background: #514078;
+    transform: scale(0.92);
+}
+
+/* Tombol hapus */
+.pin-delete {
+    background: rgba(75, 48, 90, 0.9);
+    color: #F2D9F5;
+}
+
+/* Tombol enter */
+.pin-submit {
+    background: #5576B8;
+    color: white;
+    border: 1px solid rgba(190, 210, 255, 0.3);
+}
+
+.pin-submit:hover {
+    background: #7294D4;
+    box-shadow: 0 0 18px rgba(114, 148, 212, 0.5);
+}
+
+/* GALAXY BACKGROUND DECORATIONS */
+
+.space-decorations {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.welcome-card {
+    position: relative;
+    z-index: 2;
+}
+
+/* BINTANG */
+.space-star {
+    position: absolute;
+    color: #E5D9FF;
+    text-shadow: 0 0 12px #BBA5FF;
+    animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+.star-one {
+    top: 13%;
+    left: 15%;
+    font-size: 35px;
+}
+
+.star-two {
+    top: 22%;
+    right: 16%;
+    font-size: 28px;
+    animation-delay: 1s;
+}
+
+.star-three {
+    bottom: 18%;
+    left: 21%;
+    font-size: 32px;
+    animation-delay: 1.5s;
+}
+
+.star-four {
+    bottom: 25%;
+    right: 14%;
+    font-size: 22px;
+    animation-delay: 2s;
+}
+
+/* PLANET */
+.space-planet {
+    position: absolute;
+    top: 58%;
+    left: 9%;
+    font-size: 48px;
+    animation: floatSpace 5s ease-in-out infinite;
+}
+
+/* ROKET */
+.space-rocket {
+    position: absolute;
+    top: 17%;
+    right: 9%;
+    font-size: 38px;
+    transform: rotate(-35deg);
+    animation: floatSpace 4s ease-in-out infinite;
+}
+
+/* ANIMASI */
+@keyframes twinkle {
+    from {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+@keyframes floatSpace {
+    0%, 100% {
+        transform: translateY(0) rotate(-10deg);
+    }
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+/* GALAXY STAR TRANSITION */
+
+.star-transition {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    pointer-events: none;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    background: radial-gradient(
+        circle,
+        rgba(105, 83, 170, 0.4),
+        rgba(8, 11, 36, 0.95)
+    );
+    transition: opacity 0.5s ease;
+}
+
+.star-transition.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.transition-star {
+    position: absolute;
+    color: #F1E9FF;
+    font-size: 25px;
+    text-shadow: 0 0 12px #C4B5FD,
+                 0 0 25px #A78BFA;
+    animation: starAppear 1.5s ease-in-out forwards;
+}
+
+@keyframes starAppear {
+    0% {
+        opacity: 0;
+        transform: scale(0) rotate(0deg);
+    }
+
+    40% {
+        opacity: 1;
+        transform: scale(1.5) rotate(90deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(0.5) rotate(180deg);
+    }
+}
+
+/* CANDLE FLAME ANIMATION */
+
+.flame {
+    animation: flicker 0.6s infinite alternate;
+    transform-origin: bottom center;
+}
+
+@keyframes flicker {
+    from {
+        transform: scale(1) rotate(-3deg);
+    }
+
+    to {
+        transform: scale(1.15) rotate(3deg);
+    }
+}
+
+/* BLOW OUT CANDLE */
+
+.candle.blown .flame {
+    display: block;
+    animation: flameOut 0.4s ease-out forwards;
+}
+
+.candle.blown .flame::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    left: 1px;
+    top: 0;
+
+    background: rgba(220, 220, 235, 0.8);
+    border-radius: 50%;
+
+    animation: smokeRise 0.8s ease-out forwards;
+}
+
+.candle.blown {
+    opacity: 0.7;
+}
+
+@keyframes flameOut {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.3, 0.7);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+@keyframes smokeRise {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.5);
+    }
+
+    40% {
+        opacity: 0.8;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-20px) scale(2);
+    }
+}
+
+@keyframes flameOut {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.3, 0.7);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+@keyframes smokeRise {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.5);
+    }
+
+    40% {
+        opacity: 0.8;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-20px) scale(2);
+    }
+}
+
+/* RAPATKAN DESKRIPSI DAN KUE */
+
+.birthday-description {
+    margin-bottom: 0;
+}
+
+.cake-container {
+    margin-top: 0;
+}
+
+/* GOLDEN STAR TRANSITION */
+
+.golden-star-transition {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    background: #100b24;
+
+    transition: opacity 0.4s ease;
+}
+
+.golden-star-transition.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* BINTANG EMAS */
+
+.golden-star {
+    position: absolute;
+
+    color: #FFD966;
+
+    text-shadow:
+        0 0 8px #FFD966,
+        0 0 18px #FFC83D,
+        0 0 30px #FFB800;
+
+    animation: goldenStarBurst 1.8s ease-in-out forwards;
+}
+
+@keyframes goldenStarBurst {
+    0% {
+        opacity: 0;
+        transform: scale(0) rotate(0deg);
+    }
+
+    35% {
+        opacity: 1;
+        transform: scale(1.5) rotate(90deg);
+    }
+
+    70% {
+        opacity: 1;
+        transform: scale(1.2) rotate(180deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(2) rotate(270deg);
+    }
+}
+
+
+/* ENVELOPE FLOATING */
+@keyframes envelopeFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-1deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(1deg);
+    }
+}
+
+/* HEART GLOW */
+@keyframes heartGlow {
+    0%, 100% {
+        text-shadow:
+            0 0 5px #e7c9ff,
+            0 0 12px #bd9cff;
+    }
+
+    50% {
+        text-shadow:
+            0 0 10px #ffffff,
+            0 0 20px #bd9cff,
+            0 0 30px #9877ff;
+    }
+}
+
+/* FLOATING STARS */
+.envelope-container::before,
+.envelope-container::after {
+    position: absolute;
+    color: #e7d8ff;
+    pointer-events: none;
+    z-index: 7;
+
+    text-shadow:
+        0 0 8px #c7a8ff,
+        0 0 15px #9877ff;
+
+    animation: starTwinkle 2s ease-in-out infinite;
+}
+
+.envelope-container::before {
+    content: "✦";
+    top: 15px;
+    left: 5px;
+    font-size: 22px;
+}
+
+.envelope-container::after {
+    content: "✧";
+    bottom: 15px;
+    right: 5px;
+    font-size: 27px;
+    animation-delay: 1s;
+}
+
+/* STAR TWINKLE */
+@keyframes starTwinkle {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(0.7) rotate(0deg);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3) rotate(30deg);
+    }
+}
+
+/* HOVER GLOW */
+.envelope:hover {
+    filter: drop-shadow(0 0 15px rgba(167, 139, 250, 0.5));
+}
+
+
+/* FIX ENVELOPE DISPLAY */
+.envelope-intro {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center !important;
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.envelope-intro .letter-subtitle,
+.envelope-intro .letter-heading,
+.envelope-intro .letter-hint {
+    width: 100%;
+    text-align: center;
+}
+
+.envelope-container {
+    position: relative;
+    width: 280px;
+    height: 210px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 20px auto;
+}
+
+.envelope-container .envelope {
+    position: relative;
+    display: block;
+
+    width: 280px;
+    height: 175px;
+
+    margin: 0 auto;
+    overflow: visible;
+
+    transform-style: preserve-3d;
+    animation: envelopeFloat 4s ease-in-out infinite;
+}
+
+/* BACK */
+.envelope .envelope-back {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(135deg, #51477f, #292653) !important;
+    border: 1px solid #8277b8;
+    border-radius: 5px;
+
+    z-index: 1;
+}
+
+/* LETTER PAPER */
+.envelope .letter-paper {
+    position: absolute;
+    width: 90%;
+    height: 150px;
+    left: 5%;
+    bottom: 10px;
+
+    background: #fffdf8 !important;
+    border-radius: 5px;
+
+    z-index: 2;
+}
+
+/* FRONT */
+.envelope .envelope-front {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(135deg, #7770ae, #403968) !important;
+
+    clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+
+    z-index: 4;
+}
+
+/* FLAP */
+.envelope .envelope-flap {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(135deg, #9186c8, #51477f) !important;
+
+    clip-path: polygon(0 0, 100% 0, 50% 58%);
+
+    transform-origin: top center;
+    z-index: 5;
+}
+
+/* HEART */
+.envelope .envelope-heart {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #f5e9ff !important;
+    font-size: 32px;
+    z-index: 6;
+}
+
+/* ENVELOPE INTRO TEXT */
+
+.letter-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: #f5e9ff;
+
+    margin-bottom: 0;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.letter-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-style: italic;
+    color: #d9c5ff;
+
+    margin-top: 0;
+    text-align: center;
+}
+
+
+/* ENVELOPE INTRO LAYOUT FIX */
+
+.envelope-intro {
+    position: relative;
+
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    text-align: center !important;
+    padding: 40px 20px;
+
+    gap: 0;
+}
+
+/* MAIN HEADING */
+.envelope-intro .letter-heading {
+    display: block !important;
+    position: relative !important;
+
+    width: 100%;
+    max-width: 100%;
+    margin: 0 !important;
+
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.2;
+
+    color: #f5e9ff;
+    letter-spacing: 2px;
+    text-align: center !important;
+}
+
+/* SUBTITLE */
+.envelope-intro .letter-subtitle {
+    display: block !important;
+    position: relative !important;
+
+    width: 100%;
+    margin: 0 0 22px !important;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-style: italic;
+
+    color: #d9c5ff;
+    text-align: center !important;
+}
+
+/* CLICK INSTRUCTION */
+.envelope-intro .letter-hint {
+    display: block !important;
+    position: relative !important;
+
+    width: 100%;
+    margin: 0 0 15px !important;
+
+    font-size: 15px;
+    color: #91b6e8;
+    text-align: center !important;
+}
+
+/* ENVELOPE POSITION */
+.envelope-intro .envelope-container {
+    position: relative !important;
+
+    width: 280px;
+    height: 210px;
+
+    margin: 10px auto 0 !important;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* ENVELOPE HOVER EFFECT */
+
+.envelope {
+    cursor: pointer;
+    transition: filter 0.4s ease;
+}
+
+.envelope:hover {
+    filter:
+        drop-shadow(0 0 15px rgba(167, 139, 250, 0.7))
+        brightness(1.15);
+
+    animation-duration: 1.5s;
+}
+
+.envelope-intro {
+    min-height: 100vh;
+    width: 100%;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* FULL LETTER SECTION */
+.full-letter-section {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+
+    box-sizing: border-box;
+    padding: 55px 25px 70px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: transparent;
+    color: #ffffff;
+}
+
+/* DECORATION */
+.letter-decoration {
+    color: #d9c5ff;
+    font-size: 35px;
+    margin-bottom: 15px;
+
+    text-shadow: 0 0 15px #a78bfa;
+}
+
+/* SMALL LABEL */
+.full-letter-label {
+    color: #c8b9e8;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-align: center;
+
+    margin-bottom: 15px;
+}
+
+/* MAIN TITLE */
+.full-letter-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 6vw, 48px);
+
+    line-height: 1.3;
+    color: #ffffff;
+    text-align: center;
+
+    margin: 0;
+}
+
+.full-letter-title span {
+    display: block;
+    color: #d9c5ff;
+    font-style: italic;
+}
+
+/* DIVIDER */
+.letter-divider {
+    color: #c5a9ff;
+    font-size: 20px;
+    margin: 25px 0 30px;
+
+    text-shadow: 0 0 12px #9877ff;
+}
+
+/* LETTER TEXT */
+.full-letter-text {
+    width: 100%;
+    max-width: 650px;
+
+    color: #f2f0ff;
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+
+    line-height: 2;
+    text-align: left;
+}
+
+.full-letter-text p {
+    margin-bottom: 22px;
+}
+
+/* DATE */
+.letter-date-full {
+    text-align: right;
+    color: #b8acd8;
+    font-size: 13px;
+}
+
+/* CLOSING */
+.full-letter-closing {
+    text-align: right;
+    color: #e1d2ff;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+
+    margin-top: 35px;
+}
+
+/* BOTTOM HEART */
+.letter-bottom-heart {
+    color: #d9c5ff;
+    font-size: 30px;
+    margin-top: 25px;
+
+    text-shadow: 0 0 15px #9877ff;
+}
+
+/* FIX FULL LETTER APPEARANCE */
+
+.letter-scroll-page {
+    background: transparent !important;
+}
+
+.full-letter-section {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* TITLE COLOR */
+.full-letter-title {
+    color: #ffffff !important;
+}
+
+.full-letter-title span {
+    color: #d9c5ff !important;
+}
+
+
+/* GALAXY NOTE POPUP */
+
+#letterPage .note-card {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: calc(100% - 40px);
+    max-width: 380px;
+    box-sizing: border-box;
+
+    padding: 35px 25px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(42, 34, 83, 0.98),
+        rgba(24, 35, 75, 0.98)
+    );
+
+    border: 1px solid rgba(210, 190, 255, 0.65);
+    border-radius: 22px;
+
+    box-shadow:
+        0 0 25px rgba(160, 130, 255, 0.25),
+        0 15px 50px rgba(0, 0, 0, 0.4);
+
+    z-index: 200;
+    animation: noteAppear 0.6s ease;
+}
+
+#letterPage .note-card-content {
+    color: #f3edff;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+#letterPage .note-card-heart {
+    display: block;
+    color: #d9c5ff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#letterPage .note-card-footer {
+    display: block;
+    margin-top: 20px;
+    color: #cbb8ff;
+    font-size: 14px;
+}
+
+#letterPage .note-card .notes-button {
+    display: block;
+    margin: 25px auto 0;
+
+    background: linear-gradient(
+        135deg,
+        #8273bd,
+        #5876a8
+    );
+
+    color: white;
+    border: 1px solid rgba(220, 205, 255, 0.5);
+    border-radius: 30px;
+    padding: 12px 22px;
+}
+
+
+
+@keyframes noteShake {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    15% {
+        transform: translate(-9px, -12px) rotate(-18deg);
+    }
+    30% {
+        transform: translate(10px, -20px) rotate(20deg);
+    }
+    45% {
+        transform: translate(-11px, -5px) rotate(-15deg);
+    }
+    60% {
+        transform: translate(8px, -15px) rotate(16deg);
+    }
+    75% {
+        transform: translate(-5px, -3px) rotate(-9deg);
+    }
+    90% {
+        transform: translate(4px, -5px) rotate(7deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+}
+
+
+/* FORCE VISIBLE GALAXY NOTE BOXES */
+
+#letterPage .jar-body .jar-note {
+    position: absolute !important;
+
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px;
+    min-height: 40px;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    box-sizing: border-box !important;
+
+    border-radius: 9px !important;
+    border: 1px solid rgba(255, 255, 255, 0.9) !important;
+
+    background: #e9e0ff !important;
+    color: #7962aa !important;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.25),
+        inset 0 2px 5px rgba(255, 255, 255, 0.9) !important;
+
+    font-size: 21px !important;
+    z-index: 5 !important;
+}
+
+/* DIFFERENT COLORS */
+
+#letterPage .jar-body .note-one {
+    background: #eee5ff !important;
+    color: #8069b5 !important;
+}
+
+#letterPage .jar-body .note-two {
+    background: #dceaff !important;
+    color: #5876a8 !important;
+}
+
+#letterPage .jar-body .note-three {
+    background: #d9d0ff !important;
+    color: #6854a0 !important;
+}
+
+#letterPage .jar-body .note-four {
+    background: #e2eaff !important;
+    color: #607eae !important;
+}
+
+#letterPage .jar-body .note-five {
+    background: #eee7ff !important;
+    color: #8069b5 !important;
+}
+
+
+
+@keyframes noteBounce {
+    0% {
+        translate: 0 0;
+        rotate: 0deg;
+    }
+
+    20% {
+        translate: -18px -65px;
+        rotate: -35deg;
+    }
+
+    40% {
+        translate: 25px -110px;
+        rotate: 45deg;
+    }
+
+    60% {
+        translate: -22px -55px;
+        rotate: -30deg;
+    }
+
+    80% {
+        translate: 15px -25px;
+        rotate: 25deg;
+    }
+
+    100% {
+        translate: 0 0;
+        rotate: 0deg;
+    }
+}
+
+
+/* NOTES PILED AT THE BOTTOM */
+
+#letterPage .jar-body .note-one {
+    left: 42px !important;
+    bottom: 8px !important;
+    transform: rotate(-18deg);
+    z-index: 2;
+}
+
+#letterPage .jar-body .note-two {
+    left: 58px !important;
+    bottom: 12px !important;
+    transform: rotate(15deg);
+    z-index: 3;
+}
+
+#letterPage .jar-body .note-three {
+    left: 78px !important;
+    bottom: 5px !important;
+    transform: rotate(-10deg);
+    z-index: 4;
+}
+
+#letterPage .jar-body .note-four {
+    left: 50px !important;
+    bottom: 32px !important;
+    transform: rotate(12deg);
+    z-index: 5;
+}
+
+#letterPage .jar-body .note-five {
+    left: 75px !important;
+    bottom: 30px !important;
+    transform: rotate(-15deg);
+    z-index: 6;
+}
+
+
+/* DIFFERENT SHAKE ANIMATIONS */
+
+#letterPage .jar-note.shake-note {
+    animation-duration: 0.9s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+}
+
+/* BOX 1 - MELAMBUNG KE KIRI */
+.note-one.shake-note {
+    animation-name: shakeNoteOne;
+}
+
+@keyframes shakeNoteOne {
+    0% { translate: 0 0; rotate: 0deg; }
+    25% { translate: -35px -75px; rotate: -55deg; }
+    50% { translate: -10px -115px; rotate: 35deg; }
+    75% { translate: -25px -40px; rotate: -25deg; }
+    100% { translate: 0 0; rotate: 0deg; }
+}
+
+/* BOX 2 - MELAMBUNG KE KANAN */
+.note-two.shake-note {
+    animation-name: shakeNoteTwo;
+}
+
+@keyframes shakeNoteTwo {
+    0% { translate: 0 0; rotate: 0deg; }
+    25% { translate: 40px -45px; rotate: 65deg; }
+    50% { translate: 25px -100px; rotate: -40deg; }
+    75% { translate: 35px -25px; rotate: 30deg; }
+    100% { translate: 0 0; rotate: 0deg; }
+}
+
+/* BOX 3 - MELONCAT TINGGI */
+.note-three.shake-note {
+    animation-name: shakeNoteThree;
+}
+
+@keyframes shakeNoteThree {
+    0% { translate: 0 0; rotate: 0deg; }
+    25% { translate: 10px -100px; rotate: 45deg; }
+    50% { translate: -35px -130px; rotate: 100deg; }
+    75% { translate: -15px -50px; rotate: 55deg; }
+    100% { translate: 0 0; rotate: 0deg; }
+}
+
+/* BOX 4 - BERPUTAR KE SAMPING */
+.note-four.shake-note {
+    animation-name: shakeNoteFour;
+}
+
+@keyframes shakeNoteFour {
+    0% { translate: 0 0; rotate: 0deg; }
+    25% { translate: -45px -35px; rotate: -80deg; }
+    50% { translate: -15px -90px; rotate: -150deg; }
+    75% { translate: 20px -20px; rotate: -70deg; }
+    100% { translate: 0 0; rotate: 0deg; }
+}
+
+/* BOX 5 - MEMANTUL KE ATAS */
+.note-five.shake-note {
+    animation-name: shakeNoteFive;
+}
+
+@keyframes shakeNoteFive {
+    0% { translate: 0 0; rotate: 0deg; }
+    25% { translate: 30px -80px; rotate: 75deg; }
+    50% { translate: -20px -45px; rotate: 140deg; }
+    75% { translate: 15px -95px; rotate: 65deg; }
+    100% { translate: 0 0; rotate: 0deg; }
+}
+
+
+/* BOX SHAKE ANIMATION */
+
+#letterPage .jar-note.shake-note {
+    animation-duration: 1s !important;
+    animation-timing-function: ease-in-out !important;
+    animation-fill-mode: both !important;
+}
+
+/* BOX 1 */
+#letterPage .note-one.shake-note {
+    animation-name: shakeNoteOne !important;
+}
+
+@keyframes shakeNoteOne {
+    0% {
+        transform: translate(0, 0) rotate(-18deg);
+    }
+    25% {
+        transform: translate(-30px, -65px) rotate(-110deg);
+    }
+    50% {
+        transform: translate(-15px, -120px) rotate(-200deg);
+    }
+    75% {
+        transform: translate(-35px, -40px) rotate(-280deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(-378deg);
+    }
+}
+
+/* BOX 2 */
+#letterPage .note-two.shake-note {
+    animation-name: shakeNoteTwo !important;
+}
+
+@keyframes shakeNoteTwo {
+    0% {
+        transform: translate(0, 0) rotate(15deg);
+    }
+    25% {
+        transform: translate(35px, -80px) rotate(100deg);
+    }
+    50% {
+        transform: translate(20px, -115px) rotate(210deg);
+    }
+    75% {
+        transform: translate(45px, -35px) rotate(300deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(375deg);
+    }
+}
+
+/* BOX 3 */
+#letterPage .note-three.shake-note {
+    animation-name: shakeNoteThree !important;
+}
+
+@keyframes shakeNoteThree {
+    0% {
+        transform: translate(0, 0) rotate(-10deg);
+    }
+    25% {
+        transform: translate(15px, -110px) rotate(120deg);
+    }
+    50% {
+        transform: translate(-35px, -90px) rotate(250deg);
+    }
+    75% {
+        transform: translate(25px, -25px) rotate(330deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(710deg);
+    }
+}
+
+/* BOX 4 */
+#letterPage .note-four.shake-note {
+    animation-name: shakeNoteFour !important;
+}
+
+@keyframes shakeNoteFour {
+    0% {
+        transform: translate(0, 0) rotate(12deg);
+    }
+    25% {
+        transform: translate(-45px, -45px) rotate(-100deg);
+    }
+    50% {
+        transform: translate(-20px, -120px) rotate(-250deg);
+    }
+    75% {
+        transform: translate(30px, -55px) rotate(-340deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(-708deg);
+    }
+}
+
+/* BOX 5 */
+#letterPage .note-five.shake-note {
+    animation-name: shakeNoteFive !important;
+}
+
+@keyframes shakeNoteFive {
+    0% {
+        transform: translate(0, 0) rotate(-15deg);
+    }
+    25% {
+        transform: translate(40px, -100px) rotate(90deg);
+    }
+    50% {
+        transform: translate(-15px, -130px) rotate(230deg);
+    }
+    75% {
+        transform: translate(25px, -45px) rotate(360deg);
+    }
+    100% {
+        transform: translate(0, 0) rotate(705deg);
+    }
+}
+
+/* TOMBOL CLOSE NOTE */
+#letterPage .close-note-button {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+    color: #e5d8ff;
+
+    font-size: 30px;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#letterPage .close-note-button:hover {
+    color: #ffffff;
+    transform: rotate(90deg);
+}
+
+/* =================================
+   GALAXY MUSIC PLAYER
+================================= */
+
+/* Kapsul utama */
+#musicWidget .music-capsule {
+    background: linear-gradient(
+        135deg,
+        rgba(47, 39, 91, 0.96),
+        rgba(35, 48, 100, 0.96),
+        rgba(75, 57, 119, 0.96)
+    );
+
+    border: 1px solid rgba(205, 190, 255, 0.55);
+
+    border-radius: 50px;
+
+    box-shadow:
+        0 0 12px rgba(157, 133, 255, 0.35),
+        0 0 28px rgba(105, 135, 255, 0.2),
+        inset 0 0 15px rgba(220, 205, 255, 0.08);
+}
+
+/* Piringan musik */
+#musicWidget .music-disc {
+    background: linear-gradient(
+        135deg,
+        #bba8f5,
+        #7d78c8,
+        #526fa8
+    );
+
+    color: #ffffff;
+
+    box-shadow:
+        0 0 12px rgba(195, 175, 255, 0.55);
+}
+
+/* Judul lagu */
+#musicWidget .music-title {
+    color: #ffffff;
+}
+
+/* Nama penyanyi */
+#musicWidget .music-artist {
+    color: #c9c0f2;
+}
+
+/* Equalizer */
+#musicWidget .music-equalizer span {
+    background: #c9b5ff;
+    box-shadow: 0 0 8px rgba(201, 181, 255, 0.8);
+}
+
+/* Tombol play dan pause */
+#musicWidget .music-play {
+    background: linear-gradient(
+        135deg,
+        #a895e8,
+        #6f7fc5
+    );
+
+    color: #ffffff;
+    border: 1px solid rgba(225, 215, 255, 0.5);
+
+    box-shadow: 0 0 10px rgba(170, 150, 255, 0.35);
+}
+
+/* Tombol expand */
+#musicWidget .music-expand {
+    background: transparent;
+    color: #e2d8ff;
+}
+
+/* Efek hover tombol */
+#musicWidget .music-play:hover {
+    background: linear-gradient(
+        135deg,
+        #c1afff,
+        #8799e3
+    );
+
+    box-shadow: 0 0 18px rgba(190, 170, 255, 0.7);
+}
+
+#musicWidget .music-expand:hover {
+    color: #ffffff;
+}
+
+/* MENGUBAH KAPSUL HIJAU MENJADI GALAKSI */
+#musicWidget .music-capsule {
+    background: linear-gradient(
+        135deg,
+        #302653,
+        #252d59,
+        #443568
+    ) !important;
+
+    border: 1px solid rgba(196, 177, 255, 0.65) !important;
+
+    box-shadow:
+        0 0 12px rgba(153, 126, 255, 0.35),
+        0 0 25px rgba(100, 125, 255, 0.2),
+        inset 0 0 15px rgba(210, 195, 255, 0.08) !important;
+}
+
+/* BLACK GALAXY MUSIC CAPSULE */
+#musicWidget .music-capsule {
+    background: linear-gradient(
+        135deg,
+        #101018,
+        #171525,
+        #211b35
+    ) !important;
+
+    border: 1px solid rgba(190, 170, 255, 0.45) !important;
+
+    box-shadow:
+        0 0 12px rgba(130, 105, 210, 0.2),
+        0 0 25px rgba(80, 70, 150, 0.15) !important;
+}
+
+
+/* UKURAN GAMBAR BIRTHDAY */
+#letterPage .birthday-art-container {
+    width: 55%;
+    max-width: 520px;
+    flex-shrink: 0;
+}
+
+#letterPage .birthday-art-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* BIRTHDAY INTRO */
+#letterPage .birthday-intro {
+    width: 100%;
+    max-width: 1150px;
+    margin: 30px auto 60px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    box-sizing: border-box;
+}
+
+/* GAMBAR SEBELAH KIRI */
+#letterPage .birthday-art-container {
+    width: 45%;
+    max-width: 430px;
+    flex-shrink: 0;
+}
+
+#letterPage .birthday-art-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* TEKS SEBELAH KANAN */
+#letterPage .birthday-intro-text {
+    flex: 1;
+    text-align: left;
+}
+
+#letterPage .birthday-intro-text .letter-decoration {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+#letterPage .birthday-intro-text .full-letter-label {
+    text-align: left;
+}
+
+#letterPage .birthday-intro-text .full-letter-title {
+    text-align: left;
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+    #letterPage .birthday-intro {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #letterPage .birthday-art-container {
+        width: 75%;
+    }
+
+    #letterPage .birthday-intro-text {
+        text-align: center;
+    }
+
+    #letterPage .birthday-intro-text .letter-decoration,
+    #letterPage .birthday-intro-text .full-letter-label,
+    #letterPage .birthday-intro-text .full-letter-title {
+        text-align: center;
+    }
+}
+
+/* MERAPATKAN ISI PEMBUKA SURAT */
+#letterPage .full-letter-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0;
+}
+
+/* Mengurangi jarak bawah intro */
+#letterPage .birthday-intro {
+    margin-bottom: 10px !important;
+}
+
+/* Mengurangi jarak antar elemen intro */
+#letterPage .birthday-intro-text .letter-decoration {
+    margin-bottom: 8px !important;
+}
+
+#letterPage .birthday-intro-text .full-letter-label {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+}
+
+#letterPage .birthday-intro-text .full-letter-title {
+    margin-top: 0 !important;
+    margin-bottom: 10px !important;
+}
+
+
+/* =================================
+   PIXEL WELCOME GATE
+================================= */
+
+#entryGate {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 50% 50%,
+            #302052,
+            transparent 65%
+        ),
+        linear-gradient(
+            135deg,
+            #171436,
+            #101b3c
+        );
+}
+
+/* PIXEL STARS */
+
+#entryGate .pixel-stars span {
+    position: absolute;
+    color: #d9c5ff;
+    font-size: 25px;
+    animation: pixelBlink 1.5s steps(2) infinite alternate;
+}
+
+#entryGate .pixel-stars span:nth-child(1) {
+    top: 15%;
+    left: 15%;
+}
+
+#entryGate .pixel-stars span:nth-child(2) {
+    top: 25%;
+    right: 15%;
+}
+
+#entryGate .pixel-stars span:nth-child(3) {
+    bottom: 20%;
+    left: 20%;
+}
+
+#entryGate .pixel-stars span:nth-child(4) {
+    bottom: 15%;
+    right: 20%;
+}
+
+#entryGate .pixel-stars span:nth-child(5) {
+    top: 45%;
+    right: 8%;
+}
+
+@keyframes pixelBlink {
+    from { opacity: .3; }
+    to { opacity: 1; }
+}
+
+/* PIXEL DIALOG */
+
+#entryGate .pixel-dialog {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 570px;
+
+    padding: 35px 25px;
+
+    box-sizing: border-box;
+    text-align: center;
+
+    color: #f5efff;
+    font-family: "Courier New", monospace;
+
+    background: #28204c;
+
+    border: 5px solid #a58be8;
+
+    box-shadow:
+        8px 8px 0 #100d29,
+        0 0 25px rgba(168, 135, 255, .3);
+
+    image-rendering: pixelated;
+}
+
+/* TOP DECORATION */
+
+#entryGate .pixel-dialog-top {
+    display: flex;
+    justify-content: space-between;
+
+    padding-bottom: 15px;
+    border-bottom: 3px dashed #8170bb;
+
+    color: #d9c5ff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* ICON */
+
+#entryGate .pixel-icon {
+    margin: 25px 0 15px;
+
+    font-size: 45px;
+    color: #d9c5ff;
+
+    text-shadow: 4px 4px 0 #67529b;
+}
+
+/* TEXT */
+
+#entryGate .pixel-small {
+    color: #b7a5e7;
+    font-size: 11px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+#entryGate h1 {
+    margin: 22px 0;
+
+    color: #ffffff;
+    font-size: clamp(24px, 5vw, 36px);
+    line-height: 1.5;
+
+    font-family: "Courier New", monospace;
+    font-weight: 900;
+
+    text-shadow: 4px 4px 0 #59477e;
+}
+
+#entryGate .pixel-question {
+    color: #d7ccef;
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+#entryGate .pixel-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+#entryGate .pixel-buttons button {
+    width: 145px;
+    padding: 15px 10px;
+
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    border: 3px solid #d9c5ff;
+
+    transition: transform .15s;
+}
+
+#entryGate .pixel-buttons button:hover {
+    transform: translateY(-4px);
+}
+
+#entryGate .pixel-yes {
+    color: white;
+    background: #7960bb;
+    box-shadow: 5px 5px 0 #403267;
+}
+
+#entryGate .pixel-no {
+    color: #e9dcff;
+    background: #393052;
+    box-shadow: 5px 5px 0 #171329;
+}
+
+/* MESSAGE */
+
+#entryGate .pixel-message {
+    min-height: 22px;
+    margin-top: 22px;
+
+    color: #f0c6e4;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+#entryGate .pixel-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+
+    border-top: 3px dashed #8170bb;
+
+    color: #a998d6;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    #entryGate .pixel-dialog {
+        padding: 25px 15px;
+    }
+
+    #entryGate .pixel-buttons {
+        gap: 12px;
+    }
+
+    #entryGate .pixel-buttons button {
+        width: 120px;
+    }
+}
+
+/* LIGHT GREY PIXEL DIALOG */
+#entryGate .pixel-dialog {
+    background: #e5e5eb;
+    border: 5px solid #bcbcca;
+
+    box-shadow:
+        8px 8px 0 #77758b,
+        0 0 25px rgba(190, 180, 255, .2);
+
+    color: #29243d;
+}
+
+/* TOP DECORATION */
+#entryGate .pixel-dialog-top {
+    color: #65568f;
+    border-bottom-color: #b8afcf;
+}
+
+/* ICON */
+#entryGate .pixel-icon {
+    color: #8069b5;
+    text-shadow: 3px 3px 0 #c9bce8;
+}
+
+/* TEXT */
+#entryGate .pixel-small {
+    color: #776b9b;
+}
+
+#entryGate h1 {
+    color: #38304f;
+    text-shadow: 3px 3px 0 #c9c2d9;
+}
+
+#entryGate .pixel-question {
+    color: #625b70;
+}
+
+/* YES BUTTON - GALAXY */
+#entryGate .pixel-yes {
+    background: linear-gradient(
+        135deg,
+        #9278dc,
+        #526fae,
+        #51427e
+    );
+
+    color: white;
+    border: 3px solid #b9a7ed;
+
+    box-shadow: 5px 5px 0 #594b83;
+}
+
+/* NO BUTTON - RED */
+#entryGate .pixel-no {
+    background: linear-gradient(
+        135deg,
+        #ed777e,
+        #c84659
+    );
+
+    color: white;
+    border: 3px solid #ffb1b5;
+
+    box-shadow: 5px 5px 0 #963747;
+}
+
+/* MESSAGE */
+#entryGate .pixel-message {
+    color: #bd526e;
+}
+
+/* FOOTER */
+#entryGate .pixel-footer {
+    color: #82769e;
+    border-top-color: #b8afcf;
+}
+
+/* PERKECIL PIXEL WELCOME DIALOG */
+#entryGate .pixel-dialog {
+    max-width: 430px;
+    padding: 22px 25px;
+    border-width: 4px;
+}
+
+/* Header */
+#entryGate .pixel-dialog-top {
+    padding-bottom: 10px;
+    font-size: 11px;
+}
+
+/* Ikon bintang */
+#entryGate .pixel-icon {
+    font-size: 32px;
+    margin: 15px 0 8px;
+}
+
+/* Tulisan kecil */
+#entryGate .pixel-small {
+    font-size: 9px;
+}
+
+/* Judul */
+#entryGate h1 {
+    font-size: 25px;
+    line-height: 1.4;
+    margin: 15px 0;
+}
+
+/* Pertanyaan */
+#entryGate .pixel-question {
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+/* Tombol */
+#entryGate .pixel-buttons button {
+    width: 115px;
+    padding: 11px 8px;
+    font-size: 12px;
+}
+
+/* Pesan NO */
+#entryGate .pixel-message {
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* Footer */
+#entryGate .pixel-footer {
+    margin-top: 15px;
+    padding-top: 10px;
+    font-size: 9px;
+}
+
+/* DARKER LIGHT GREY PIXEL DIALOG */
+#entryGate .pixel-dialog {
+    background: #c9c9d2;
+    border-color: #a5a5b3;
+
+    box-shadow:
+        8px 8px 0 #666477,
+        0 0 25px rgba(190, 180, 255, .2);
+}
+
+/* Warna teks */
+#entryGate .pixel-dialog-top {
+    color: #554875;
+    border-bottom-color: #a6a1b8;
+}
+
+#entryGate .pixel-icon {
+    color: #7359a8;
+}
+
+#entryGate .pixel-small {
+    color: #62577d;
+}
+
+#entryGate h1 {
+    color: #302943;
+}
+
+#entryGate .pixel-question {
+    color: #514b5d;
+}
+
+#entryGate .pixel-footer {
+    color: #665c7d;
+    border-top-color: #a6a1b8;
+}
+
+/* NO CONFIRMATION SCREEN */
+#entryGate #noConfirmation {
+    max-width: 430px;
+    padding: 30px 25px;
+    background: #c9c9d2;
+    border: 5px solid #a5a5b3;
+    box-shadow: 8px 8px 0 #666477;
+    text-align: center;
+}
+
+/* Tombol kembali */
+#entryGate .pixel-back {
+    margin-top: 15px;
+    padding: 13px 22px;
+
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: bold;
+
+    color: white;
+    background: #526477;
+
+    border: 3px solid #aebdca;
+    box-shadow: 5px 5px 0 #303d4d;
+
+    cursor: pointer;
+    transition: transform .15s;
+}
+
+#entryGate .pixel-back:hover {
+    transform: translateY(-3px);
+}
+
+/* Sembunyikan tampilan */
+#entryGate .hidden {
+    display: none !important;
+}
+#entryGate #noConfirmation {
+    width: 100%;
+    max-width: 430px;
+    box-sizing: border-box;
+    background: #c9c9d2;
+    border: 5px solid #a5a5b3;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 8px 8px 0 #666477;
+}
+
+
+/* Sembunyikan tampilan */
+#entryGate .hidden {
+    display: none !important;
+}
+
+/* Tampilan konfirmasi NO */
+#entryGate #noConfirmation {
+    width: 100%;
+    max-width: 430px;
+    box-sizing: border-box;
+    background: #c9c9d2;
+    border: 5px solid #a5a5b3;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 8px 8px 0 #666477;
+}
+
+/* GALAXY DECORATION */
+#entryGate {
+    overflow: hidden;
+}
+
+/* Semua hiasan berada di belakang dialog */
+#entryGate .galaxy-decor {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Planet */
+#entryGate .galaxy-planet {
+    position: absolute;
+    top: 12%;
+    right: 12%;
+    font-size: 65px;
+    animation: planetFloat 5s ease-in-out infinite;
+}
+
+/* Roket */
+#entryGate .galaxy-rocket {
+    position: absolute;
+    bottom: 12%;
+    left: 10%;
+    font-size: 55px;
+    transform: rotate(-20deg);
+    animation: rocketFloat 4s ease-in-out infinite;
+}
+
+/* Bintang jatuh */
+#entryGate .shooting-star {
+    position: absolute;
+    top: 25%;
+    left: -10%;
+    color: #dceaff;
+    font-size: 25px;
+    text-shadow: 0 0 12px #a8caff;
+    animation: shootingStar 5s linear infinite;
+}
+
+#entryGate .star-two {
+    top: 55%;
+    animation-delay: 2.5s;
+    font-size: 18px;
+}
+
+/* Animasi planet */
+@keyframes planetFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    }
+    50% {
+        transform: translateY(-15px) rotate(8deg);
+    }
+}
+
+/* Animasi roket */
+@keyframes rocketFloat {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-20deg);
+    }
+    50% {
+        transform: translate(12px, -15px) rotate(-15deg);
+    }
+}
+
+/* Animasi bintang jatuh */
+@keyframes shootingStar {
+    0% {
+        left: -10%;
+        top: 25%;
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    70% {
+        opacity: 1;
+    }
+    100% {
+        left: 110%;
+        top: 65%;
+        opacity: 0;
+    }
+}
+
+/* Pastikan dialog berada di depan hiasan */
+#entryGate .pixel-dialog {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* EXTRA PIXEL DECORATION */
+#entryGate .extra-pixel-decor {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Pixel sparkle */
+#entryGate .pixel-sparkle {
+    position: absolute;
+    color: #d8c5ff;
+    font-size: 27px;
+    text-shadow:
+        2px 2px 0 #7654cf,
+        0 0 12px #a78bfa;
+    animation: pixelTwinkle 2.5s ease-in-out infinite;
+}
+
+#entryGate .sparkle-one {
+    top: 18%;
+    left: 18%;
+}
+
+#entryGate .sparkle-two {
+    top: 35%;
+    right: 13%;
+    animation-delay: .7s;
+}
+
+#entryGate .sparkle-three {
+    bottom: 18%;
+    right: 20%;
+    animation-delay: 1.2s;
+}
+
+#entryGate .sparkle-four {
+    bottom: 28%;
+    left: 12%;
+    animation-delay: 1.7s;
+}
+
+#entryGate .sparkle-five {
+    top: 12%;
+    left: 75%;
+    animation-delay: .4s;
+}
+
+/* Kotak pixel kecil */
+#entryGate .pixel-dot {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: #b9a0ff;
+    box-shadow: 0 0 8px #a78bfa;
+    animation: pixelBlink 2s infinite alternate;
+}
+
+#entryGate .dot-one {
+    top: 30%;
+    left: 8%;
+}
+
+#entryGate .dot-two {
+    top: 70%;
+    right: 9%;
+    animation-delay: .5s;
+}
+
+#entryGate .dot-three {
+    bottom: 12%;
+    left: 35%;
+    animation-delay: 1s;
+}
+
+#entryGate .dot-four {
+    top: 15%;
+    right: 30%;
+    animation-delay: 1.5s;
+}
+
+/* Animasi */
+@keyframes pixelTwinkle {
+    0%, 100% {
+        opacity: .35;
+        transform: scale(.75);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+}
+
+@keyframes pixelBlink {
+    from {
+        opacity: .3;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* LOADING SCREEN */
+#entryGate #loadingScreen {
+    width: 100%;
+    max-width: 430px;
+    box-sizing: border-box;
+    background: #c9c9d2;
+    border: 5px solid #a5a5b3;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 8px 8px 0 #666477;
+}
+
+#entryGate .loading-star {
+    font-size: 55px;
+    color: #526db5;
+    margin: 20px 0;
+    animation: loadingRotate 1.5s linear infinite;
+}
+
+#entryGate .pixel-loading-bar {
+    width: 100%;
+    height: 24px;
+    background: #77778b;
+    border: 4px solid #55556c;
+    box-sizing: border-box;
+    margin: 25px auto 12px;
+    overflow: hidden;
+}
+
+#entryGate .pixel-loading-progress {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #5279c7, #8db9ff);
+    transition: width 0.1s linear;
+}
+
+#entryGate .loading-percent {
+    font-family: monospace;
+    font-weight: bold;
+    color: #29234e;
+    font-size: 16px;
+}
+
+@keyframes loadingRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* GIFT PAGE GALAXY DECORATION */
+
+#giftPage {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Hiasan background */
+#giftPage .gift-background-decor {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Bintang */
+#giftPage .gift-star {
+    position: absolute;
+    color: #c9c4ff;
+    font-size: 25px;
+    text-shadow: 0 0 12px #9b8cff;
+    animation: giftTwinkle 2s ease-in-out infinite alternate;
+}
+
+#giftPage .star-1 { top: 12%; left: 12%; }
+#giftPage .star-2 { top: 25%; right: 15%; animation-delay: .5s; }
+#giftPage .star-3 { top: 65%; left: 8%; animation-delay: 1s; }
+#giftPage .star-4 { top: 78%; right: 12%; animation-delay: .7s; }
+#giftPage .star-5 { top: 40%; left: 22%; animation-delay: 1.2s; }
+#giftPage .star-6 { top: 18%; right: 35%; animation-delay: .3s; }
+#giftPage .star-7 { bottom: 12%; left: 38%; animation-delay: .8s; }
+#giftPage .star-8 { bottom: 30%; right: 25%; animation-delay: 1.5s; }
+
+@keyframes giftTwinkle {
+    from {
+        opacity: .3;
+        transform: scale(.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+/* Planet */
+#giftPage .gift-planet {
+    position: absolute;
+    display: block;
+    border-radius: 50%;
+}
+
+#giftPage .planet-1 {
+    width: 65px;
+    height: 65px;
+    top: 15%;
+    right: 8%;
+    background: linear-gradient(135deg, #8b83c9, #383c75);
+    box-shadow: 0 0 25px rgba(139,131,201,.4);
+}
+
+#giftPage .planet-2 {
+    width: 35px;
+    height: 35px;
+    bottom: 15%;
+    left: 12%;
+    background: linear-gradient(135deg, #e2a8c6, #795b9e);
+    box-shadow: 0 0 20px rgba(226,168,198,.4);
+}
+
+/* Meteor */
+#giftPage .gift-meteor {
+    position: absolute;
+    width: 75px;
+    height: 3px;
+    top: 30%;
+    left: -100px;
+    background: linear-gradient(90deg, transparent, #d7d0ff);
+    transform: rotate(-35deg);
+    animation: giftMeteor 7s linear infinite;
+    opacity: 0;
+}
+
+@keyframes giftMeteor {
+    0% {
+        left: -100px;
+        top: 30%;
+        opacity: 0;
+    }
+    10% { opacity: 1; }
+    35% {
+        left: 110%;
+        top: 65%;
+        opacity: 0;
+    }
+    100% {
+        left: 110%;
+        opacity: 0;
+    }
+}
+
+/* Pastikan isi halaman berada di depan hiasan */
+#giftPage .gift-content {
+    position: relative;
+    z-index: 1;
+}
+
+#openNotesButton {
+    background: linear-gradient(
+        135deg,
+        #26365f,
+        #414779,
+        #62558f
+    );
+    color: #f4efff;
+    border: 1px solid rgba(190, 175, 255, 0.6);
+    border-radius: 30px;
+    box-shadow:
+        0 0 10px rgba(142, 125, 255, 0.3),
+        0 0 20px rgba(100, 85, 190, 0.2);
+    transition: all 0.3s ease;
+}
+
+#openNotesButton:hover {
+    background: linear-gradient(
+        135deg,
+        #394b82,
+        #59529a,
+        #7965ad
+    );
+    box-shadow:
+        0 0 15px rgba(180, 160, 255, 0.5),
+        0 0 28px rgba(130, 110, 220, 0.35);
+    transform: translateY(-3px);
+}
+
+/* TWINKLING STARS - LITTLE NOTES */
+#littleNotesSection {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.twinkling-stars {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.twinkling-stars span {
+    position: absolute;
+    color: #dcd5ff;
+    font-size: 15px;
+    opacity: 0.3;
+    animation: twinkle 2.5s ease-in-out infinite alternate;
+    text-shadow: 0 0 8px #b9a9ff;
+}
+
+.twinkling-stars span:nth-child(1) {
+    top: 12%;
+    left: 15%;
+    animation-delay: 0s;
+}
+
+.twinkling-stars span:nth-child(2) {
+    top: 25%;
+    left: 80%;
+    animation-delay: 0.8s;
+}
+
+.twinkling-stars span:nth-child(3) {
+    top: 40%;
+    left: 30%;
+    animation-delay: 1.2s;
+}
+
+.twinkling-stars span:nth-child(4) {
+    top: 65%;
+    left: 12%;
+    animation-delay: 0.4s;
+}
+
+.twinkling-stars span:nth-child(5) {
+    top: 75%;
+    left: 85%;
+    animation-delay: 1.5s;
+}
+
+.twinkling-stars span:nth-child(6) {
+    top: 18%;
+    left: 55%;
+    animation-delay: 0.6s;
+}
+
+.twinkling-stars span:nth-child(7) {
+    top: 88%;
+    left: 45%;
+    animation-delay: 1s;
+}
+
+.twinkling-stars span:nth-child(8) {
+    top: 50%;
+    left: 90%;
+    animation-delay: 1.8s;
+}
+
+.twinkling-stars span:nth-child(9) {
+    top: 30%;
+    left: 8%;
+    animation-delay: 0.3s;
+}
+
+.twinkling-stars span:nth-child(10) {
+    top: 85%;
+    left: 70%;
+    animation-delay: 1.3s;
+}
+
+.twinkling-stars span:nth-child(11) {
+    top: 55%;
+    left: 65%;
+    animation-delay: 0.9s;
+}
+
+.twinkling-stars span:nth-child(12) {
+    top: 10%;
+    left: 92%;
+    animation-delay: 2s;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: 0.15;
+        transform: scale(0.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE - SAMSUNG GALAXY A26
+   Target layar HP: 360px - 430px
+===================================== */
+
+@media screen and (max-width: 650px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    /* GENERAL */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    button {
+        max-width: 100%;
+        min-height: 42px;
+        touch-action: manipulation;
+    }
+
+    /* 1. YES / NO PAGE */
+    #entryGate {
+        padding: 14px;
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+
+    #entryGate .pixel-dialog {
+        width: 100%;
+        max-width: 390px;
+        padding: 22px 16px;
+        box-sizing: border-box;
+    }
+
+    #entryGate .pixel-dialog h1 {
+        font-size: clamp(23px, 7vw, 32px);
+        line-height: 1.3;
+    }
+
+    #entryGate .pixel-question {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    #entryGate .pixel-buttons {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    #entryGate .pixel-buttons button {
+        width: 115px;
+        min-height: 44px;
+    }
+
+    #entryGate .galaxy-planet {
+        font-size: 35px;
+    }
+
+    #entryGate .galaxy-rocket {
+        font-size: 30px;
+    }
+
+    /* 2. PIN PAGE */
+    .welcome-page {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 30px 16px;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .welcome-card {
+        width: 100%;
+        max-width: 390px;
+        padding: 25px 18px;
+        box-sizing: border-box;
+    }
+
+    .welcome-card .description,
+    .welcome-card .password-instruction {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .pin-container {
+        width: 100%;
+    }
+
+    .pin-keypad {
+        width: 100%;
+        max-width: 270px;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 10px;
+    }
+
+    .pin-key {
+        min-width: 0;
+        min-height: 48px;
+    }
+
+    #unlockButton {
+        width: 100%;
+        max-width: 270px;
+    }
+
+    /* 3. GIFT PAGE */
+    #giftPage {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 30px 16px;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+
+    #giftPage .gift-content {
+        width: 100%;
+        max-width: 430px;
+        margin: auto;
+        padding: 15px 5px;
+        box-sizing: border-box;
+    }
+
+    #giftPage .gift-content h1 {
+        font-size: clamp(30px, 8vw, 42px);
+    }
+
+    #giftPage .gift-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .gift-wrapper {
+        transform: scale(.85);
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+
+    /* 4. BIRTHDAY CAKE PAGE */
+    .birthday-page {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 20px 12px;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+
+    .birthday-content {
+        width: 100%;
+        max-width: 430px;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+
+    .birthday-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .birthday-title {
+        font-size: clamp(34px, 10vw, 48px);
+    }
+
+    .birthday-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .cake-container {
+        transform: scale(.85);
+        transform-origin: center center;
+        margin-top: 10px;
+        margin-bottom: 5px;
+    }
+
+    .candle-instruction {
+        font-size: 12px;
+    }
+
+    /* 5. ENVELOPE PAGE */
+    #letterPage {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .envelope-intro {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 25px 15px;
+        box-sizing: border-box;
+    }
+
+    .letter-heading {
+        font-size: clamp(32px, 9vw, 45px);
+    }
+
+    .letter-subtitle {
+        font-size: 20px;
+    }
+
+    .envelope-container {
+        transform: scale(.85);
+        transform-origin: center center;
+    }
+
+    .letter-hint {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    /* 6. FULL LETTER */
+    #letterPage .letter-scroll-page {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    #letterPage .full-letter-section {
+        width: 100%;
+        padding: 30px 18px;
+        box-sizing: border-box;
+    }
+
+    #letterPage .birthday-intro {
+        width: 100%;
+        margin: 15px auto 25px;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    #letterPage .birthday-art-container {
+        width: 78%;
+        max-width: 300px;
+    }
+
+    #letterPage .birthday-intro-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    #letterPage .full-letter-title {
+        font-size: clamp(28px, 8vw, 38px);
+    }
+
+    #letterPage .full-letter-label {
+        font-size: 12px;
+    }
+
+    #letterPage .letter-divider {
+        margin: 15px auto;
+    }
+
+    #letterPage .full-letter-text {
+        width: 100%;
+        padding: 0 3px;
+        box-sizing: border-box;
+        font-size: 20px;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+    }
+
+    #letterPage .full-letter-text p {
+        margin-bottom: 18px;
+    }
+
+    /* 7. LITTLE NOTES */
+    #littleNotesSection {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 45px 16px;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    #littleNotesSection .notes-title {
+        font-size: clamp(28px, 8vw, 38px);
+        text-align: center;
+    }
+
+    #littleNotesSection .notes-description {
+        max-width: 330px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 13px;
+        line-height: 1.7;
+        text-align: center;
+    }
+
+    #littleNotesSection .notes-jar-placeholder {
+        transform: scale(.85);
+        transform-origin: center center;
+    }
+
+    #littleNotesSection .jar-hint {
+        font-size: 11px;
+        text-align: center;
+    }
+
+    #littleNotesSection .notes-button {
+        max-width: 250px;
+    }
+
+    #littleNotesSection .note-card {
+        width: calc(100% - 30px);
+        max-width: 360px;
+        box-sizing: border-box;
+    }
+
+    #littleNotesSection .note-card-content {
+        padding: 25px 18px;
+        box-sizing: border-box;
+    }
+
+    #littleNotesSection #noteMessage {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* 8. FINAL BIRTHDAY PAGE */
+    .ending-page {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 40px 18px;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    .ending-content {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .ending-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .ending-moon {
+        font-size: 60px;
+    }
+
+    .ending-title {
+        font-size: clamp(27px, 8vw, 38px);
+        line-height: 1.3;
+    }
+
+    .ending-message {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ending-footer {
+        font-size: 11px;
+    }
+
+    .ending-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .ending-buttons button {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* 9. MUSIC PLAYER */
+    #musicWidget {
+        max-width: calc(100vw - 20px);
+        box-sizing: border-box;
+    }
+
+    #musicWidget .music-capsule {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* LAYAR HP KECIL */
+@media screen and (max-width: 380px) {
+
+    #entryGate .pixel-dialog {
+        padding: 18px 12px;
+    }
+
+    .welcome-card {
+        padding: 20px 13px;
+    }
+
+    .pin-keypad {
+        max-width: 245px;
+        gap: 8px;
+    }
+
+    .pin-key {
+        min-height: 44px;
+    }
+
+    .gift-wrapper,
+    .cake-container,
+    .envelope-container {
+        transform: scale(.75);
+    }
+
+    #letterPage .full-letter-text {
+        font-size: 18px;
+    }
+
+    #littleNotesSection .notes-jar-placeholder {
+        transform: scale(.75);
+    }
+}

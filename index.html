@@ -1,0 +1,757 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Surprise For You</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Dekorasi background -->
+    <div class="decoration star star-1">✦</div>
+    <div class="decoration star star-2">✧</div>
+    <div class="decoration star star-3">✦</div>
+
+    <div class="decoration heart heart-1">♡</div>
+    <div class="decoration heart heart-2">♥</div>
+    <div class="decoration heart heart-3">♡</div>
+
+
+<!-- PIXEL WELCOME PAGE -->
+
+<section id="entryGate" class="entry-gate">
+
+    <div class="pixel-stars">
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>⋆</span>
+        <span>✧</span>
+    </div>
+
+
+<!-- Hiasan galaxy background -->
+<div class="galaxy-decor">
+
+    <span class="galaxy-planet">🪐</span>
+
+    <span class="galaxy-rocket">🚀</span>
+
+    <span class="shooting-star">✦</span>
+
+    <span class="shooting-star star-two">✧</span>
+
+</div>
+
+<!-- Tambahan hiasan pixel -->
+<div class="extra-pixel-decor">
+    <span class="pixel-sparkle sparkle-one">✦</span>
+    <span class="pixel-sparkle sparkle-two">✧</span>
+    <span class="pixel-sparkle sparkle-three">✦</span>
+    <span class="pixel-sparkle sparkle-four">✧</span>
+    <span class="pixel-sparkle sparkle-five">✦</span>
+    <span class="pixel-dot dot-one"></span>
+    <span class="pixel-dot dot-two"></span>
+    <span class="pixel-dot dot-three"></span>
+    <span class="pixel-dot dot-four"></span>
+</div>
+
+    <!-- HALAMAN YES / NO -->
+    <div class="pixel-dialog" id="firstChoice">
+
+        <div class="pixel-dialog-top">
+            <span>♡</span>
+            <span>WELCOME</span>
+            <span>♡</span>
+        </div>
+
+        <div class="pixel-icon">✦</div>
+
+        <p class="pixel-small">
+            A LITTLE SURPRISE IS WAITING
+        </p>
+
+        <h1>
+            OPEN THIS<br>
+            WEBSITE?
+        </h1>
+
+        <p class="pixel-question">
+            Do you want to open this little surprise?
+        </p>
+
+        <div class="pixel-buttons">
+            <button id="entryYes" class="pixel-yes">YES</button>
+            <button id="entryNo" class="pixel-no">NO</button>
+        </div>
+
+        <p id="entryMessage" class="pixel-message"></p>
+
+        <div class="pixel-footer">
+            ★ PRESS YES TO CONTINUE ★
+        </div>
+
+    </div>
+
+    <!-- HALAMAN KONFIRMASI NO -->
+    <div class="pixel-dialog hidden" id="noConfirmation">
+
+        <div class="pixel-dialog-top">
+            <span>♡</span>
+            <span>WAIT A MINUTE</span>
+            <span>♡</span>
+        </div>
+
+        <div class="pixel-icon">🥺</div>
+
+        <h1>ARE YOU SURE?</h1>
+
+        <p class="pixel-question">
+            Are you really sure you don't want to see it?
+        </p>
+
+        <button id="backToChoice" class="pixel-back">
+            ← GO BACK
+        </button>
+
+        <div class="pixel-footer">
+            ★ YOU CAN STILL CHANGE YOUR MIND ★
+        </div>
+
+    </div>
+
+<!-- LOADING SCREEN -->
+<div class="pixel-dialog hidden" id="loadingScreen">
+
+    <div class="pixel-dialog-top">
+        <span>♡</span>
+        <span>LOADING</span>
+        <span>♡</span>
+    </div>
+
+    <div class="loading-star">✦</div>
+
+    <h1>PLEASE WAIT!</h1>
+
+    <p class="pixel-question">
+        Preparing your little surprise...
+    </p>
+
+    <div class="pixel-loading-bar">
+        <div class="pixel-loading-progress" id="loadingProgress"></div>
+    </div>
+
+    <p class="loading-percent" id="loadingPercent">0%</p>
+
+    <div class="pixel-footer">
+        ★ SOMETHING SPECIAL IS COMING ★
+    </div>
+
+</div>
+
+</section>
+
+
+    <!-- Halaman utama -->
+    <main class="welcome-page">
+<div class="space-decorations">
+    <span class="space-star star-one">✦</span>
+    <span class="space-star star-two">✧</span>
+    <span class="space-star star-three">⋆</span>
+    <span class="space-star star-four">✦</span>
+    <span class="space-planet">🪐</span>
+    <span class="space-rocket">🚀</span>
+</div>
+        <div class="welcome-card" id="welcomeCard">
+
+            <div class="top-decoration">
+                <span>♡</span>
+                <span>✦</span>
+                <span>♡</span>
+            </div>
+
+
+            <p class="description">
+                Oops, you still need to know the password to open it.
+            </p>
+
+
+            <p class="password-instruction">
+                Find out the secret code...
+            </p>
+
+            <!-- Input password -->
+        <!-- PIN INPUT -->
+
+<div class="pin-container">
+
+    <!-- INPUT PIN TERSEMBUNYI -->
+    <input
+        type="text"
+        id="passwordInput"
+        maxlength="4"
+        autocomplete="off"
+    >
+
+    <!-- EMPAT INDIKATOR PIN -->
+    <div class="pin-dots" id="pinDots">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- KEYPAD -->
+    <div class="pin-keypad">
+
+        <button class="pin-key" data-number="1">1</button>
+        <button class="pin-key" data-number="2">2</button>
+        <button class="pin-key" data-number="3">3</button>
+
+        <button class="pin-key" data-number="4">4</button>
+        <button class="pin-key" data-number="5">5</button>
+        <button class="pin-key" data-number="6">6</button>
+
+        <button class="pin-key" data-number="7">7</button>
+        <button class="pin-key" data-number="8">8</button>
+        <button class="pin-key" data-number="9">9</button>
+
+        <button class="pin-key pin-delete" id="pinDelete">×</button>
+        <button class="pin-key" data-number="0">0</button>
+        <button class="pin-key pin-submit" id="pinSubmit">↵</button>
+
+    </div>
+
+</div>
+
+
+<p class="pin-hint">
+    Enter your 4-digit secret code
+</p>
+
+            <!-- Pesan error -->
+           <p id="errorMessage" class="error-message">
+    Wrong code! Try again ♡
+</p>
+
+            <!-- Tombol -->
+            <button
+                id="unlockButton"
+                class="unlock-button"
+            >
+                Unlock My Surprise
+                <span>→</span>
+            </button>
+
+
+        </div>
+
+    </main>
+
+    
+
+    <!-- GIFT PAGE -->
+<section class="gift-page hidden" id="giftPage">
+    <!-- GIFT BACKGROUND DECORATION -->
+<div class="gift-background-decor">
+    <span class="gift-star star-1">✦</span>
+    <span class="gift-star star-2">✧</span>
+    <span class="gift-star star-3">✦</span>
+    <span class="gift-star star-4">⋆</span>
+    <span class="gift-star star-5">✧</span>
+    <span class="gift-star star-6">✦</span>
+    <span class="gift-star star-7">⋆</span>
+    <span class="gift-star star-8">✧</span>
+
+    <span class="gift-planet planet-1"></span>
+    <span class="gift-planet planet-2"></span>
+
+    <span class="gift-meteor"></span>
+</div>
+    <div class="gift-content">
+        <p class="gift-subtitle">A little something for you ♡</p>
+
+        <h1>You have a gift!</h1>
+
+        <p class="gift-description">
+            Someone prepared a little surprise just for you.
+            Are you ready to open it?
+        </p>
+
+        <!-- GIFT BOX -->
+        <div class="gift-wrapper" id="giftWrapper">
+
+            <div class="gift-box" id="giftBox">
+
+                <!-- Gift lid -->
+                <div class="gift-lid">
+                    <div class="lid-ribbon"></div>
+                </div>
+
+                <!-- Gift body -->
+                <div class="gift-body">
+                    <div class="gift-ribbon"></div>
+                </div>
+
+                <!-- Bow -->
+                <div class="gift-bow">
+                    <div class="bow-left"></div>
+                    <div class="bow-right"></div>
+                    <div class="bow-center"></div>
+                </div>
+
+            </div>
+
+            <!-- Sparkles -->
+            <div class="sparkle sparkle1">✦</div>
+            <div class="sparkle sparkle2">✧</div>
+            <div class="sparkle sparkle3">♡</div>
+            <div class="sparkle sparkle4">✦</div>
+
+        </div>
+
+        <p class="click-hint" id="clickHint">
+            ✨ Click the gift box to open it ✨
+        </p>
+
+        
+    </div>
+<div class="star-transition" id="starTransition"></div>
+</section>
+
+<!-- HAPPY BIRTHDAY PAGE -->
+<section class="birthday-page hidden" id="birthdayPage">
+
+    <div class="birthday-decor decor-heart">♡</div>
+    <div class="birthday-decor decor-star">✦</div>
+    <div class="birthday-decor decor-star2">✧</div>
+    <div class="birthday-decor decor-heart2">♥</div>
+
+    <div class="birthday-content">
+
+        <p class="birthday-subtitle">A special day for someone special</p>
+
+        <h1 class="birthday-title">
+            Happy Birthday!
+        </h1>
+
+
+        <p class="birthday-description">
+            Today is all about you.
+            I hope your day is filled with happiness,
+            laughter, and everything you love.
+        </p>
+
+        <!-- CAKE -->
+        <div class="cake-container">
+
+            <div class="cake">
+
+                <div class="cake-candles">
+
+                    <div class="candle" data-candle="1">
+                        <div class="flame"></div>
+                        <div class="candle-stick"></div>
+                    </div>
+
+                    <div class="candle" data-candle="2">
+                        <div class="flame"></div>
+                        <div class="candle-stick"></div>
+                    </div>
+
+                    <div class="candle" data-candle="3">
+                        <div class="flame"></div>
+                        <div class="candle-stick"></div>
+                    </div>
+
+                </div>
+
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+
+            </div>
+
+            <div class="cake-plate"></div>
+
+        </div>
+
+        <p class="candle-instruction" id="candleInstruction">
+            ✨ Click each candle to blow it out! ✨
+        </p>
+
+        <p class="birthday-wish hidden" id="birthdayWish">
+            Make a wish... ♡
+        </p>
+
+        <button class="birthday-next hidden" id="birthdayNext">
+            Continue ♡
+        </button>
+
+    </div>
+
+</section>  
+    <!-- BIRTHDAY LETTER PAGE -->
+
+<section class="letter-page hidden" id="letterPage">
+
+    <!-- ENVELOPE INTRO -->
+<!-- ENVELOPE INTRO -->
+<div class="envelope-intro" id="envelopeIntro">
+
+    <h1 class="letter-heading">
+        i have something
+    </h1>
+
+    <p class="letter-subtitle">
+        for you.
+    </p>
+
+    <p class="letter-hint" id="letterHint">
+        Click the envelope to open your letter
+    </p>
+
+    <div class="envelope-container">
+
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper">
+                <div class="letter-inner">
+                    <h2>For You ♡</h2>
+                </div>
+            </div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-heart">♡</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- FULL SCREEN SCROLLING LETTER -->
+    <div class="letter-scroll-page hidden" id="letterScrollPage">
+
+        <!-- LETTER SECTION -->
+        <section class="full-letter-section">
+
+    <!-- BIRTHDAY INTRO -->
+    <div class="birthday-intro">
+
+        <!-- GAMBAR DI KIRI -->
+        <div class="birthday-art-container">
+            <img src="birthday-art.png" alt="Birthday Art">
+        </div>
+
+        <!-- TEKS DI KANAN -->
+        <div class="birthday-intro-text">
+
+            <div class="letter-decoration">♡</div>
+
+            <p class="full-letter-label">
+                A letter written just for you
+            </p>
+
+            <h1 class="full-letter-title">
+                Happy Birthday,
+            </h1>
+
+        </div>
+
+    </div>
+
+            <div class="letter-divider">♡ ✦ ♡</div>
+
+            <div class="full-letter-text">
+
+                
+
+                <p>
+                    Dear D, ♡
+                </p>
+
+                <p>
+                    Happy birthday! semogaa di umur yang 
+                    baru ini kamu selalu sehat, bahagia, dan
+                    dikelilingi orang-orang yang tulus sama kamu.
+                    May every day feel a little lighter than the
+                    last one.
+                </p>
+
+                <p>
+                    Aku harap semua hal yang kamu usahain pelan-pelan
+                    jadi nyata. kalo lagi cape, it's okei to rest. 
+                    kamu gaa harus kuat setiap saat, dan kamu sudaa 
+                    melakukan yang terbaik. Ingat yaa tak perlu selalu 
+                    kuat, kan ada aku :p
+                </p>
+
+                <p>
+                    Semoga tahun ini penuh dengan hal-hal yang bikin kamu 
+                    senyum; kopi enak, lagu favorit, dan kabar baik yang 
+                    datang tanpa diduga. You deserve all of it, and more.
+                </p>
+
+                <p>
+                    Aku tau gaa semua hari itu gampang, ada hari yang rasanya
+                    berat banget, juga ada hari yang dimana bikin kamu ragu
+                    sama diri sendiri :o Tapii look at how far you've come.
+                    Kamu udah ngelewatin banyak hal, dan kamu masih disini,
+                    masih berusaha, masih baik hati. That's something to be
+                    proud of. Di umur yang baru ini, semoga kamu lebih sayang 
+                    sama diri sendiri, rezekimu lancar, langkahmu dimudahkan
+                    dan hatimu selalu tenang.
+                </p>
+
+                <p>
+                    Aku juga mau ucapin banyak-banyak terimakasii karena dengan 
+                    hadirnya kamu buat hari-hari jadi lebih berarti, terimakasii
+                    atas waktu yang kamu luangkan, terimakasi buat setiap makanan 
+                    yang kamu beli buat aku, terimakasii udah ajak aku kemanapun,
+                    terimakasii pokoknyaa. Maaf yaa kalo sifat atau perkataan aku 
+                    selama setahun ini ada yang bikin kamu kesel. Maaf juga kalo 
+                    kadang apa yang aku pengen dari kamu malah terlihat memaksa...
+                </p>
+
+                <p>
+                    Hiduplah lebih lama, sebab selama tuhan belum berkata selesai,
+                    selama itu pula hidup masih layak dicintai. Whatever is going
+                    on with u, you're totally got this because you are amazing!. 
+                    Happy birthday anak baikkk:D
+                </p>
+
+                <p class="full-letter-closing">
+                    With love,<br>
+                    Someone whos's glad you exist. -ksa
+                </p>
+
+            </div>
+
+            <div class="letter-bottom-heart">
+                ♡
+            </div>
+
+        
+
+        </section>
+
+
+        <!-- LITTLE NOTES SECTION -->
+        <section class="little-notes-section" id="littleNotesSection">
+            <div class="twinkling-stars">
+                <span>✦</span>
+                <span>✧</span>
+                <span>·</span>
+                <span>✦</span>
+                <span>✧</span>
+                <span>·</span>
+                <span>✦</span>
+                <span>✧</span>
+                <span>·</span>
+                <span>✦</span>
+                <span>✧</span>
+                <span>·</span>
+            </div>
+            <h1 class="notes-title">
+                Little notes, just for u
+            </h1>
+
+            <p class="notes-description">
+                Some little reminders, wishes, and words
+                that I hope will make you smile.
+            </p>
+
+            <!-- JAR WILL BE CREATED HERE -->
+            <div class="notes-jar-placeholder" id="notesJar">
+
+                <div class="jar-lid"></div>
+
+                <div class="jar-body">
+
+                    <div class="jar-note note-one">♡</div>
+                    <div class="jar-note note-two">✿</div>
+                    <div class="jar-note note-three">✦</div>
+                    <div class="jar-note note-four">♫</div>
+                    <div class="jar-note note-five">☾</div>
+
+                </div>
+
+            </div>
+
+            <p class="jar-hint">
+                ✨ give it a little shake or tap them one by one ✨
+            </p>
+
+            <button class="notes-button" id="openNotesButton">
+                Shake it!
+            </button>
+
+            
+            <div class="note-card hidden" id="noteCard">
+
+                <button class="close-note-button" id="closeNoteButton">
+                    &times;
+                </button>
+
+            <div class="note-card-content">
+                <span class="note-card-heart">♡</span>
+
+                <p id="noteMessage">
+                    You deserve all the happiness in the world.
+                </p>
+
+                <span class="note-card-footer">
+                    A little wish for you ♡
+                </span>
+
+                <button class="notes-button" id="anotherNoteButton">
+                    Pick Another Note ♡
+                </button>
+            </div>
+            </div>
+
+        </section>
+
+    </div>
+    
+</section>
+<!-- FINAL BIRTHDAY PAGE -->
+<section id="birthdayEndingPage" class="ending-page hidden">
+
+    <div class="ending-stars">
+        <span>✦</span>
+        <span>✧</span>
+        <span>·</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>·</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>·</span>
+        <span>✧</span>
+        <span>✦</span>
+    </div>
+
+    <div class="shooting-star"></div>
+
+    <div class="ending-content">
+
+        <p class="ending-subtitle">
+            ✦ A LITTLE UNIVERSE FOR YOU ✦
+        </p>
+
+        <div class="ending-moon">☾</div>
+
+        <h1 class="ending-title">
+            And That's All for Now...
+        </h1>
+
+        <div class="ending-divider">✧ ♡ ✧</div>
+
+        <div class="ending-message">
+
+            <p>
+                I hope these little surprises made you smile,
+                even just a little.
+            </p>
+
+            <p>
+                No matter where life takes you, I hope you
+                always find reasons to smile, dreams to chase,
+                and beautiful moments to remember.
+            </p>
+
+            <p>
+                Keep shining, just like the stars above.
+            </p>
+
+            <p class="ending-birthday">
+                Happy birthday once again! ♡
+            </p>
+
+        </div>
+
+        <p class="ending-footer">
+            This little universe was made just for you.
+        </p>
+
+        <div class="ending-buttons">
+
+            <button id="replayBirthdayButton">
+                ↻ Replay the Surprise
+            </button>
+
+            <button id="backToLittleNotesButton">
+                ♡ Back to Little Notes
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- MUSIC PLAYER -->
+<div class="music-widget hidden" id="musicWidget">
+
+<audio id="birthdayMusic" loop>
+    <source src="music/last-night-on-earth.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- MUSIC CAPSULE -->
+    <div class="music-capsule">
+
+        <div class="music-disc">♫</div>
+
+        <div class="music-info">
+            <span class="music-title">Last Night On Earth</span>
+            <span class="music-artist">Green Day</span>
+        </div>
+
+        <div class="music-equalizer">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <button id="musicToggle" class="music-play">
+            ▶
+        </button>
+
+        <button id="musicPanelToggle" class="music-expand">
+            ↑
+        </button>
+
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+<!-- GOLDEN STAR TRANSITION -->
+<div class="golden-star-transition" id="goldenStarTransition"></div>
+
+</body>
+</html>
